@@ -1,0 +1,74 @@
+[
+  {
+    "user_id": 1,
+    "item_id": 101,
+    "domain": "courses",
+    "interaction_type": "dislike",
+    "value": 1.0,
+    "timestamp": "2025-11-03T13:10:54.640616",
+    "metadata": {}
+  },
+  {
+    "user_id": 1,
+    "item_id": 182,
+    "domain": "courses",
+    "interaction_type": "dislike",
+    "value": 1.0,
+    "timestamp": "2025-11-03T13:13:08.648842",
+    "metadata": {}
+  },
+  {
+    "user_id": 1,
+    "item_id": 462,
+    "domain": "movies",
+    "interaction_type": "like",
+    "value": 1.0,
+    "timestamp": "2025-11-03T13:18:27.713725",
+    "metadata": {}
+  },
+  {
+    "user_id": 1,
+    "item_id": 2,
+    "domain": "courses",
+    "interaction_type": "enroll",
+    "value": 1.0,
+    "timestamp": "2025-11-03T13:29:21.468999",
+    "metadata": {}
+  },
+  {
+    "user_id": 1,
+    "item_id": 2,
+    "domain": "courses",
+    "interaction_type": "dislike",
+    "value": 1.0,
+    "timestamp": "2025-11-03T13:58:13.394688",
+    "metadata": {}
+  },
+  {
+    "user_id": 1,
+    "item_id": 52,
+    "domain": "courses",
+    "interaction_type": "dislike",
+    "value": 1.0,
+    "timestamp": "2025-11-03T13:58:14.061086",
+    "metadata": {}
+  },
+  {
+    "user_id": 1,
+    "item_id": 19,
+    "domain": "courses",
+    "interaction_type": "dislike",
+    "value": 1.0,
+    "timestamp": "2025-11-03T13:58:16.488250",
+    "metadata": {}
+  },
+  {
+    "user_id": 1,
+    "item_id": 189,
+    "domain": "products",
+    "interaction_type": "dislike",
+    "value": 1.0,
+    "timestamp": "2025-11-03T14:28:47.693916",
+    "metadata": {}
+  }
+]

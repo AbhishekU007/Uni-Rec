@@ -1,0 +1,401 @@
+product_id,name,category,brand,price,rating,description
+1,USB Cable Basic,Books,Penguin,126.24,5.35,High-quality books product with excellent features.
+2,Running Shoes Pro,Home & Kitchen,Philips,12.35,4.54,High-quality home & kitchen product with excellent features.
+3,Water Bottle Elite,Clothing,Levi's,26.09,3.91,High-quality clothing product with excellent features.
+4,Yoga Mat Premium,Home & Kitchen,KitchenAid,27.65,3.68,High-quality home & kitchen product with excellent features.
+5,Phone Case Premium,Home & Kitchen,Philips,52.49,3.7,High-quality home & kitchen product with excellent features.
+6,Backpack ,Home & Kitchen,KitchenAid,65.53,4.17,High-quality home & kitchen product with excellent features.
+7,Water Bottle ,Sports,Adidas,39.37,3.66,High-quality sports product with excellent features.
+8,Coffee Maker Basic,Books,Scholastic,28.09,4.65,High-quality books product with excellent features.
+9,Backpack ,Clothing,Nike,82.51,3.61,High-quality clothing product with excellent features.
+10,Running Shoes Elite,Electronics,LG,55.22,4.65,High-quality electronics product with excellent features.
+11,Desk Lamp Premium,Clothing,Zara,9.42,4.53,High-quality clothing product with excellent features.
+12,Power Bank Pro,Clothing,Zara,25.77,4.54,High-quality clothing product with excellent features.
+13,Mouse Basic,Books,Scholastic,23.31,3.12,High-quality books product with excellent features.
+14,Bluetooth Speaker Elite,Sports,Nike,9.82,4.23,High-quality sports product with excellent features.
+15,Wireless Headphones Premium,Health,NordicTrack,64.83,3.66,High-quality health product with excellent features.
+16,Keyboard Pro,Clothing,Nike,94.69,3.2,High-quality clothing product with excellent features.
+17,Backpack Premium,Beauty,Maybelline,46.8,3.47,High-quality beauty product with excellent features.
+18,Laptop Stand Basic,Health,Fitbit,26.05,4.23,High-quality health product with excellent features.
+19,Power Bank Pro,Clothing,Zara,21.15,3.97,High-quality clothing product with excellent features.
+20,Running Shoes Pro,Home & Kitchen,Dyson,136.77,3.85,High-quality home & kitchen product with excellent features.
+21,Smart Watch ,Books,HarperCollins,115.32,3.52,High-quality books product with excellent features.
+22,Tablet Case ,Books,Random House,84.93,5.06,High-quality books product with excellent features.
+23,Water Bottle ,Sports,Adidas,4.22,3.72,High-quality sports product with excellent features.
+24,Wireless Headphones Pro,Beauty,Sephora,89.04,4.08,High-quality beauty product with excellent features.
+25,Smart Watch ,Sports,Nike,72.47,3.84,High-quality sports product with excellent features.
+26,Coffee Maker Pro,Clothing,Zara,54.52,4.11,High-quality clothing product with excellent features.
+27,Monitor Stand ,Books,Random House,160.74,4.35,High-quality books product with excellent features.
+28,Wireless Headphones Pro,Electronics,Apple,70.08,3.95,High-quality electronics product with excellent features.
+29,Power Bank Basic,Home & Kitchen,Dyson,30.7,3.94,High-quality home & kitchen product with excellent features.
+30,Smart Watch Pro,Health,Garmin,74.18,3.95,High-quality health product with excellent features.
+31,Backpack Elite,Health,Fitbit,66.81,5.45,High-quality health product with excellent features.
+32,Yoga Mat Pro,Home & Kitchen,Dyson,119.48,4.0,High-quality home & kitchen product with excellent features.
+33,Laptop Stand ,Home & Kitchen,IKEA,166.21,3.96,High-quality home & kitchen product with excellent features.
+34,USB Cable ,Books,Scholastic,6.51,3.6,High-quality books product with excellent features.
+35,Power Bank Pro,Sports,Nike,7.7,3.99,High-quality sports product with excellent features.
+36,Monitor Stand ,Books,Random House,50.93,5.21,High-quality books product with excellent features.
+37,Mouse Elite,Clothing,Adidas,69.34,4.07,High-quality clothing product with excellent features.
+38,Tablet Case Basic,Electronics,Sony,114.6,2.87,High-quality electronics product with excellent features.
+39,Laptop Stand Premium,Beauty,MAC,63.28,4.66,High-quality beauty product with excellent features.
+40,Phone Case Basic,Health,Garmin,11.4,4.89,High-quality health product with excellent features.
+41,Phone Case Pro,Health,NordicTrack,70.14,3.95,High-quality health product with excellent features.
+42,Monitor Stand Premium,Clothing,Zara,94.14,5.56,High-quality clothing product with excellent features.
+43,Monitor Stand Premium,Home & Kitchen,IKEA,59.97,4.35,High-quality home & kitchen product with excellent features.
+44,Desk Lamp ,Beauty,Maybelline,31.58,3.69,High-quality beauty product with excellent features.
+45,Smart Watch ,Home & Kitchen,KitchenAid,114.7,3.69,High-quality home & kitchen product with excellent features.
+46,Running Shoes Basic,Home & Kitchen,Dyson,53.71,3.91,High-quality home & kitchen product with excellent features.
+47,Yoga Mat Premium,Home & Kitchen,KitchenAid,80.72,4.4,High-quality home & kitchen product with excellent features.
+48,Coffee Maker ,Beauty,Maybelline,141.11,3.89,High-quality beauty product with excellent features.
+49,Coffee Maker Basic,Health,NordicTrack,38.17,3.61,High-quality health product with excellent features.
+50,Laptop Stand ,Beauty,Maybelline,32.06,4.43,High-quality beauty product with excellent features.
+51,USB Cable Premium,Home & Kitchen,KitchenAid,106.59,3.65,High-quality home & kitchen product with excellent features.
+52,Wireless Headphones ,Clothing,Levi's,119.3,5.01,High-quality clothing product with excellent features.
+53,Water Bottle Premium,Beauty,MAC,75.6,5.33,High-quality beauty product with excellent features.
+54,Desk Lamp Premium,Health,NordicTrack,23.06,3.45,High-quality health product with excellent features.
+55,Wireless Headphones Basic,Electronics,LG,8.44,5.1,High-quality electronics product with excellent features.
+56,Coffee Maker Elite,Home & Kitchen,Dyson,96.2,4.17,High-quality home & kitchen product with excellent features.
+57,Tablet Case Premium,Books,Penguin,66.15,3.52,High-quality books product with excellent features.
+58,Water Bottle Pro,Books,Random House,576.96,4.28,High-quality books product with excellent features.
+59,Laptop Stand ,Sports,Adidas,55.78,4.64,High-quality sports product with excellent features.
+60,USB Cable Premium,Sports,Nike,80.89,4.33,High-quality sports product with excellent features.
+61,Bluetooth Speaker Elite,Clothing,Adidas,22.68,4.48,High-quality clothing product with excellent features.
+62,Desk Lamp ,Sports,Reebok,328.34,5.01,High-quality sports product with excellent features.
+63,Water Bottle Basic,Beauty,Maybelline,245.97,3.89,High-quality beauty product with excellent features.
+64,Keyboard Elite,Health,Garmin,18.59,4.12,High-quality health product with excellent features.
+65,Power Bank Premium,Books,HarperCollins,52.87,4.86,High-quality books product with excellent features.
+66,Yoga Mat Pro,Electronics,Sony,9.2,5.12,High-quality electronics product with excellent features.
+67,Keyboard Premium,Home & Kitchen,KitchenAid,42.69,3.94,High-quality home & kitchen product with excellent features.
+68,Yoga Mat Elite,Electronics,Dell,18.17,3.21,High-quality electronics product with excellent features.
+69,Mouse Basic,Home & Kitchen,Philips,113.89,4.24,High-quality home & kitchen product with excellent features.
+70,Phone Case Elite,Books,Penguin,13.76,3.42,High-quality books product with excellent features.
+71,Coffee Maker Elite,Sports,Under Armour,35.74,5.2,High-quality sports product with excellent features.
+72,Tablet Case ,Home & Kitchen,IKEA,38.57,3.3,High-quality home & kitchen product with excellent features.
+73,Smart Watch Elite,Sports,Reebok,39.11,4.04,High-quality sports product with excellent features.
+74,Tablet Case Pro,Health,Fitbit,3.37,4.17,High-quality health product with excellent features.
+75,Running Shoes Elite,Sports,Nike,39.69,4.62,High-quality sports product with excellent features.
+76,Keyboard ,Sports,Nike,317.66,4.88,High-quality sports product with excellent features.
+77,Monitor Stand Elite,Books,Scholastic,38.21,3.54,High-quality books product with excellent features.
+78,Yoga Mat Basic,Clothing,H&M,655.49,4.24,High-quality clothing product with excellent features.
+79,Mouse Basic,Books,Penguin,50.7,4.19,High-quality books product with excellent features.
+80,Water Bottle Premium,Beauty,Sephora,60.95,4.11,High-quality beauty product with excellent features.
+81,Tablet Case Elite,Health,Fitbit,28.17,3.87,High-quality health product with excellent features.
+82,Laptop Stand Pro,Beauty,Maybelline,48.39,3.87,High-quality beauty product with excellent features.
+83,Backpack ,Health,Fitbit,24.51,4.26,High-quality health product with excellent features.
+84,Tablet Case Basic,Home & Kitchen,Philips,38.75,5.1,High-quality home & kitchen product with excellent features.
+85,Bluetooth Speaker Elite,Electronics,Dell,3.53,4.85,High-quality electronics product with excellent features.
+86,USB Cable Premium,Beauty,Sephora,173.84,2.96,High-quality beauty product with excellent features.
+87,Water Bottle Basic,Electronics,Samsung,35.49,3.98,High-quality electronics product with excellent features.
+88,Laptop Stand Pro,Beauty,L'Oreal,12.24,3.73,High-quality beauty product with excellent features.
+89,Smart Watch Elite,Electronics,Sony,16.47,5.25,High-quality electronics product with excellent features.
+90,Monitor Stand Elite,Electronics,Dell,127.45,4.96,High-quality electronics product with excellent features.
+91,Backpack Premium,Sports,Reebok,102.89,3.52,High-quality sports product with excellent features.
+92,Tablet Case Pro,Sports,Adidas,29.59,4.49,High-quality sports product with excellent features.
+93,Wireless Headphones Premium,Clothing,Adidas,14.73,4.63,High-quality clothing product with excellent features.
+94,Bluetooth Speaker Premium,Health,NordicTrack,39.32,3.98,High-quality health product with excellent features.
+95,Backpack Basic,Electronics,Sony,101.8,4.47,High-quality electronics product with excellent features.
+96,Coffee Maker Elite,Beauty,MAC,34.85,4.9,High-quality beauty product with excellent features.
+97,Tablet Case Pro,Beauty,Maybelline,16.96,4.57,High-quality beauty product with excellent features.
+98,Laptop Stand ,Books,Random House,90.48,4.01,High-quality books product with excellent features.
+99,Monitor Stand Elite,Electronics,LG,69.28,3.45,High-quality electronics product with excellent features.
+100,Yoga Mat Pro,Sports,Reebok,125.97,4.09,High-quality sports product with excellent features.
+101,Water Bottle ,Books,Scholastic,29.65,4.83,High-quality books product with excellent features.
+102,Yoga Mat Elite,Home & Kitchen,IKEA,24.72,3.35,High-quality home & kitchen product with excellent features.
+103,Laptop Stand Pro,Sports,Adidas,10.54,4.56,High-quality sports product with excellent features.
+104,Bluetooth Speaker ,Sports,Adidas,13.9,5.25,High-quality sports product with excellent features.
+105,Water Bottle Premium,Electronics,Apple,6.23,5.22,High-quality electronics product with excellent features.
+106,Desk Lamp Pro,Beauty,Maybelline,61.75,4.14,High-quality beauty product with excellent features.
+107,USB Cable ,Health,NordicTrack,28.99,4.44,High-quality health product with excellent features.
+108,USB Cable Pro,Clothing,Nike,48.15,4.86,High-quality clothing product with excellent features.
+109,Water Bottle Premium,Electronics,Samsung,56.05,4.29,High-quality electronics product with excellent features.
+110,Water Bottle ,Beauty,Maybelline,34.76,4.17,High-quality beauty product with excellent features.
+111,Water Bottle ,Home & Kitchen,Dyson,68.02,3.17,High-quality home & kitchen product with excellent features.
+112,Monitor Stand Basic,Electronics,Sony,12.99,4.65,High-quality electronics product with excellent features.
+113,Wireless Headphones Elite,Clothing,Nike,59.32,4.09,High-quality clothing product with excellent features.
+114,Phone Case ,Health,Fitbit,50.93,4.41,High-quality health product with excellent features.
+115,Running Shoes Premium,Clothing,Nike,29.14,3.73,High-quality clothing product with excellent features.
+116,Power Bank Basic,Beauty,MAC,60.82,3.61,High-quality beauty product with excellent features.
+117,Tablet Case ,Sports,Adidas,75.21,3.18,High-quality sports product with excellent features.
+118,Yoga Mat ,Beauty,L'Oreal,139.94,4.48,High-quality beauty product with excellent features.
+119,Running Shoes ,Electronics,Apple,64.59,4.79,High-quality electronics product with excellent features.
+120,Monitor Stand ,Home & Kitchen,Dyson,264.41,4.81,High-quality home & kitchen product with excellent features.
+121,Yoga Mat Basic,Home & Kitchen,Dyson,7.93,3.43,High-quality home & kitchen product with excellent features.
+122,Yoga Mat ,Sports,Under Armour,26.77,4.22,High-quality sports product with excellent features.
+123,Desk Lamp ,Books,Scholastic,83.9,3.76,High-quality books product with excellent features.
+124,USB Cable Elite,Sports,Reebok,60.27,3.75,High-quality sports product with excellent features.
+125,Tablet Case ,Health,Fitbit,27.13,3.36,High-quality health product with excellent features.
+126,Mouse Premium,Beauty,L'Oreal,19.86,3.39,High-quality beauty product with excellent features.
+127,Mouse Elite,Electronics,Apple,18.84,4.83,High-quality electronics product with excellent features.
+128,Water Bottle Premium,Beauty,Sephora,19.35,5.78,High-quality beauty product with excellent features.
+129,Bluetooth Speaker Basic,Home & Kitchen,Dyson,81.89,4.31,High-quality home & kitchen product with excellent features.
+130,Smart Watch Premium,Sports,Nike,21.19,4.62,High-quality sports product with excellent features.
+131,Laptop Stand Basic,Beauty,MAC,28.12,4.27,High-quality beauty product with excellent features.
+132,Wireless Headphones Basic,Health,Garmin,646.85,4.14,High-quality health product with excellent features.
+133,Water Bottle Basic,Sports,Nike,157.79,3.78,High-quality sports product with excellent features.
+134,Keyboard Basic,Electronics,Sony,48.28,5.26,High-quality electronics product with excellent features.
+135,Monitor Stand ,Home & Kitchen,IKEA,26.71,5.29,High-quality home & kitchen product with excellent features.
+136,Smart Watch Premium,Health,Garmin,101.47,3.86,High-quality health product with excellent features.
+137,Running Shoes Elite,Health,Garmin,94.11,4.78,High-quality health product with excellent features.
+138,Laptop Stand Premium,Health,Garmin,93.11,3.26,High-quality health product with excellent features.
+139,Power Bank Elite,Books,Random House,24.16,4.05,High-quality books product with excellent features.
+140,Backpack Elite,Home & Kitchen,IKEA,46.41,4.57,High-quality home & kitchen product with excellent features.
+141,Keyboard Basic,Health,NordicTrack,59.72,3.4,High-quality health product with excellent features.
+142,Tablet Case Basic,Beauty,L'Oreal,73.13,4.57,High-quality beauty product with excellent features.
+143,Bluetooth Speaker Basic,Books,Random House,87.52,4.85,High-quality books product with excellent features.
+144,Running Shoes Premium,Electronics,Sony,115.12,4.48,High-quality electronics product with excellent features.
+145,Power Bank Basic,Health,Garmin,46.61,3.2,High-quality health product with excellent features.
+146,Laptop Stand Premium,Beauty,Sephora,76.83,4.32,High-quality beauty product with excellent features.
+147,Power Bank Pro,Books,Random House,65.6,3.43,High-quality books product with excellent features.
+148,Phone Case Basic,Beauty,L'Oreal,16.96,4.83,High-quality beauty product with excellent features.
+149,Tablet Case Pro,Clothing,H&M,48.06,4.61,High-quality clothing product with excellent features.
+150,Running Shoes Elite,Books,Random House,51.44,4.22,High-quality books product with excellent features.
+151,Monitor Stand Basic,Books,HarperCollins,127.78,3.89,High-quality books product with excellent features.
+152,Smart Watch Pro,Electronics,Samsung,55.04,3.92,High-quality electronics product with excellent features.
+153,Bluetooth Speaker ,Electronics,Apple,32.38,4.01,High-quality electronics product with excellent features.
+154,Water Bottle ,Health,Fitbit,62.44,3.91,High-quality health product with excellent features.
+155,Smart Watch Elite,Books,Random House,175.52,3.66,High-quality books product with excellent features.
+156,Phone Case Premium,Health,Fitbit,41.48,3.94,High-quality health product with excellent features.
+157,Water Bottle ,Health,NordicTrack,212.51,4.32,High-quality health product with excellent features.
+158,Running Shoes Pro,Books,Scholastic,140.31,3.31,High-quality books product with excellent features.
+159,Desk Lamp ,Home & Kitchen,IKEA,65.31,4.73,High-quality home & kitchen product with excellent features.
+160,Bluetooth Speaker Pro,Electronics,Dell,54.29,4.84,High-quality electronics product with excellent features.
+161,Backpack Basic,Health,Garmin,29.81,5.05,High-quality health product with excellent features.
+162,Laptop Stand ,Electronics,Sony,498.16,3.98,High-quality electronics product with excellent features.
+163,Bluetooth Speaker Basic,Electronics,Samsung,32.03,5.07,High-quality electronics product with excellent features.
+164,Wireless Headphones Premium,Clothing,Zara,242.64,3.89,High-quality clothing product with excellent features.
+165,Wireless Headphones Basic,Clothing,H&M,32.85,4.03,High-quality clothing product with excellent features.
+166,Water Bottle Basic,Beauty,Maybelline,13.03,3.65,High-quality beauty product with excellent features.
+167,Smart Watch Pro,Books,Penguin,18.32,3.74,High-quality books product with excellent features.
+168,Phone Case ,Sports,Nike,48.3,4.34,High-quality sports product with excellent features.
+169,Yoga Mat Basic,Books,Random House,235.69,3.6,High-quality books product with excellent features.
+170,Smart Watch Basic,Clothing,Levi's,133.8,4.07,High-quality clothing product with excellent features.
+171,Coffee Maker Pro,Books,Random House,47.59,4.6,High-quality books product with excellent features.
+172,Phone Case Basic,Sports,Reebok,16.27,4.43,High-quality sports product with excellent features.
+173,Power Bank Pro,Electronics,LG,59.06,4.5,High-quality electronics product with excellent features.
+174,Desk Lamp Pro,Beauty,Sephora,66.77,5.67,High-quality beauty product with excellent features.
+175,Backpack Elite,Electronics,LG,26.42,3.88,High-quality electronics product with excellent features.
+176,Running Shoes ,Books,Scholastic,26.81,3.87,High-quality books product with excellent features.
+177,Mouse Basic,Sports,Under Armour,26.43,4.91,High-quality sports product with excellent features.
+178,USB Cable ,Health,Fitbit,206.96,3.86,High-quality health product with excellent features.
+179,Wireless Headphones Elite,Health,NordicTrack,21.75,4.48,High-quality health product with excellent features.
+180,Monitor Stand Elite,Books,Penguin,28.78,4.58,High-quality books product with excellent features.
+181,Yoga Mat Elite,Home & Kitchen,Philips,61.25,3.29,High-quality home & kitchen product with excellent features.
+182,Water Bottle Premium,Books,HarperCollins,234.99,5.28,High-quality books product with excellent features.
+183,USB Cable ,Health,Garmin,27.09,3.97,High-quality health product with excellent features.
+184,Monitor Stand Premium,Clothing,Zara,66.55,4.4,High-quality clothing product with excellent features.
+185,Power Bank Basic,Health,Garmin,96.6,5.41,High-quality health product with excellent features.
+186,Power Bank Pro,Home & Kitchen,Philips,41.89,3.72,High-quality home & kitchen product with excellent features.
+187,Water Bottle Elite,Electronics,LG,12.59,3.76,High-quality electronics product with excellent features.
+188,Coffee Maker Basic,Health,Garmin,48.37,5.28,High-quality health product with excellent features.
+189,Yoga Mat Premium,Sports,Nike,29.8,4.33,High-quality sports product with excellent features.
+190,Backpack Pro,Home & Kitchen,Dyson,49.19,4.91,High-quality home & kitchen product with excellent features.
+191,Water Bottle Pro,Sports,Under Armour,625.75,3.88,High-quality sports product with excellent features.
+192,Power Bank Elite,Sports,Reebok,30.65,4.83,High-quality sports product with excellent features.
+193,Keyboard Premium,Books,HarperCollins,98.88,5.31,High-quality books product with excellent features.
+194,Water Bottle Pro,Home & Kitchen,Dyson,89.65,3.98,High-quality home & kitchen product with excellent features.
+195,Desk Lamp ,Books,Scholastic,90.26,4.87,High-quality books product with excellent features.
+196,Desk Lamp Elite,Health,NordicTrack,113.58,4.5,High-quality health product with excellent features.
+197,Yoga Mat ,Health,NordicTrack,145.29,4.9,High-quality health product with excellent features.
+198,Running Shoes Pro,Books,Scholastic,199.17,4.59,High-quality books product with excellent features.
+199,Phone Case ,Electronics,LG,42.3,4.29,High-quality electronics product with excellent features.
+200,Mouse Pro,Clothing,H&M,167.09,3.71,High-quality clothing product with excellent features.
+201,Smart Watch Elite,Books,Penguin,72.29,3.96,High-quality books product with excellent features.
+202,Smart Watch ,Sports,Reebok,51.46,4.97,High-quality sports product with excellent features.
+203,Power Bank Pro,Clothing,Nike,60.53,4.23,High-quality clothing product with excellent features.
+204,Backpack Premium,Books,Penguin,12.83,4.65,High-quality books product with excellent features.
+205,Tablet Case Premium,Health,Garmin,95.35,5.5,High-quality health product with excellent features.
+206,Monitor Stand Elite,Sports,Reebok,36.75,4.33,High-quality sports product with excellent features.
+207,Running Shoes Basic,Books,Random House,64.16,5.15,High-quality books product with excellent features.
+208,Power Bank Basic,Sports,Reebok,45.46,4.37,High-quality sports product with excellent features.
+209,Backpack Basic,Beauty,L'Oreal,91.83,4.31,High-quality beauty product with excellent features.
+210,Smart Watch ,Sports,Reebok,32.0,4.32,High-quality sports product with excellent features.
+211,Phone Case Basic,Health,Fitbit,146.3,3.58,High-quality health product with excellent features.
+212,Coffee Maker ,Clothing,Nike,57.11,3.78,High-quality clothing product with excellent features.
+213,Running Shoes ,Electronics,Sony,165.19,3.29,High-quality electronics product with excellent features.
+214,Power Bank Basic,Electronics,Apple,28.59,4.43,High-quality electronics product with excellent features.
+215,Wireless Headphones ,Books,Scholastic,239.26,4.16,High-quality books product with excellent features.
+216,Water Bottle Elite,Beauty,Sephora,28.7,5.33,High-quality beauty product with excellent features.
+217,Laptop Stand ,Home & Kitchen,KitchenAid,11.75,2.88,High-quality home & kitchen product with excellent features.
+218,Running Shoes Elite,Beauty,Maybelline,77.64,3.9,High-quality beauty product with excellent features.
+219,Mouse Elite,Books,Random House,18.01,4.63,High-quality books product with excellent features.
+220,Water Bottle Premium,Health,Garmin,63.8,3.86,High-quality health product with excellent features.
+221,Running Shoes Premium,Health,Fitbit,13.9,4.72,High-quality health product with excellent features.
+222,Coffee Maker Pro,Electronics,Samsung,95.8,4.14,High-quality electronics product with excellent features.
+223,Keyboard Elite,Beauty,Sephora,316.92,3.56,High-quality beauty product with excellent features.
+224,Water Bottle Premium,Books,Scholastic,10.88,3.78,High-quality books product with excellent features.
+225,Mouse ,Health,Garmin,47.77,4.35,High-quality health product with excellent features.
+226,Tablet Case Elite,Sports,Reebok,39.28,4.41,High-quality sports product with excellent features.
+227,Keyboard Elite,Sports,Reebok,14.3,5.07,High-quality sports product with excellent features.
+228,Monitor Stand Premium,Clothing,H&M,46.06,4.87,High-quality clothing product with excellent features.
+229,Running Shoes ,Sports,Reebok,70.44,4.47,High-quality sports product with excellent features.
+230,Wireless Headphones Premium,Health,NordicTrack,88.39,4.47,High-quality health product with excellent features.
+231,Laptop Stand Elite,Sports,Under Armour,95.08,5.0,High-quality sports product with excellent features.
+232,Tablet Case Pro,Electronics,Dell,60.86,4.63,High-quality electronics product with excellent features.
+233,Running Shoes Basic,Home & Kitchen,IKEA,45.71,5.06,High-quality home & kitchen product with excellent features.
+234,Desk Lamp Pro,Sports,Adidas,25.42,5.28,High-quality sports product with excellent features.
+235,Wireless Headphones ,Beauty,MAC,48.03,3.34,High-quality beauty product with excellent features.
+236,Water Bottle Pro,Home & Kitchen,IKEA,56.83,3.79,High-quality home & kitchen product with excellent features.
+237,Running Shoes Pro,Books,Random House,115.89,3.81,High-quality books product with excellent features.
+238,Backpack Basic,Sports,Nike,32.0,3.07,High-quality sports product with excellent features.
+239,Keyboard ,Home & Kitchen,Philips,31.81,2.75,High-quality home & kitchen product with excellent features.
+240,Laptop Stand Basic,Sports,Reebok,10.26,4.66,High-quality sports product with excellent features.
+241,Power Bank Basic,Clothing,Zara,109.71,4.46,High-quality clothing product with excellent features.
+242,Laptop Stand ,Books,Random House,19.01,4.17,High-quality books product with excellent features.
+243,Backpack ,Beauty,MAC,49.82,3.5,High-quality beauty product with excellent features.
+244,USB Cable Elite,Electronics,Dell,224.85,4.73,High-quality electronics product with excellent features.
+245,Smart Watch Pro,Books,Random House,40.09,4.22,High-quality books product with excellent features.
+246,Running Shoes ,Health,Fitbit,61.58,2.97,High-quality health product with excellent features.
+247,Backpack Pro,Clothing,Adidas,39.05,3.79,High-quality clothing product with excellent features.
+248,Yoga Mat Basic,Sports,Under Armour,18.36,4.03,High-quality sports product with excellent features.
+249,Water Bottle Basic,Books,Random House,301.78,4.58,High-quality books product with excellent features.
+250,Mouse Pro,Health,NordicTrack,28.24,4.54,High-quality health product with excellent features.
+251,Running Shoes Premium,Electronics,Dell,202.63,4.75,High-quality electronics product with excellent features.
+252,Water Bottle Elite,Beauty,MAC,53.07,3.81,High-quality beauty product with excellent features.
+253,Smart Watch Basic,Health,NordicTrack,100.51,4.44,High-quality health product with excellent features.
+254,Backpack Premium,Books,Penguin,122.39,4.58,High-quality books product with excellent features.
+255,Backpack Pro,Clothing,Adidas,142.82,3.88,High-quality clothing product with excellent features.
+256,Coffee Maker Premium,Sports,Reebok,186.68,4.32,High-quality sports product with excellent features.
+257,Power Bank Elite,Health,Garmin,398.33,3.79,High-quality health product with excellent features.
+258,Power Bank Elite,Books,HarperCollins,283.72,4.32,High-quality books product with excellent features.
+259,Bluetooth Speaker Basic,Books,Penguin,26.07,3.91,High-quality books product with excellent features.
+260,USB Cable Pro,Beauty,L'Oreal,36.29,4.45,High-quality beauty product with excellent features.
+261,USB Cable Elite,Books,Scholastic,84.34,3.86,High-quality books product with excellent features.
+262,Yoga Mat ,Clothing,Adidas,48.8,5.49,High-quality clothing product with excellent features.
+263,Water Bottle Elite,Home & Kitchen,Philips,281.34,4.46,High-quality home & kitchen product with excellent features.
+264,Bluetooth Speaker ,Clothing,H&M,51.94,4.27,High-quality clothing product with excellent features.
+265,Keyboard Elite,Electronics,LG,92.35,3.59,High-quality electronics product with excellent features.
+266,Desk Lamp ,Beauty,L'Oreal,38.65,3.2,High-quality beauty product with excellent features.
+267,Backpack ,Electronics,Sony,74.53,4.59,High-quality electronics product with excellent features.
+268,Wireless Headphones ,Health,NordicTrack,30.84,5.14,High-quality health product with excellent features.
+269,Running Shoes Basic,Health,Garmin,14.68,3.32,High-quality health product with excellent features.
+270,Coffee Maker Pro,Clothing,Zara,62.58,4.83,High-quality clothing product with excellent features.
+271,Backpack Elite,Beauty,Sephora,269.33,3.92,High-quality beauty product with excellent features.
+272,Yoga Mat Premium,Health,NordicTrack,147.04,4.18,High-quality health product with excellent features.
+273,Mouse Premium,Beauty,MAC,42.07,4.73,High-quality beauty product with excellent features.
+274,Monitor Stand Premium,Beauty,MAC,96.0,3.25,High-quality beauty product with excellent features.
+275,Yoga Mat Pro,Sports,Nike,218.89,5.03,High-quality sports product with excellent features.
+276,Bluetooth Speaker Pro,Electronics,Dell,26.75,4.44,High-quality electronics product with excellent features.
+277,Backpack Elite,Electronics,Sony,81.95,4.36,High-quality electronics product with excellent features.
+278,Phone Case Basic,Books,Random House,28.84,3.8,High-quality books product with excellent features.
+279,Wireless Headphones Pro,Books,Penguin,48.74,4.9,High-quality books product with excellent features.
+280,Smart Watch ,Electronics,Samsung,86.11,3.98,High-quality electronics product with excellent features.
+281,Running Shoes Pro,Sports,Nike,108.17,2.49,High-quality sports product with excellent features.
+282,Monitor Stand ,Electronics,Samsung,157.71,3.16,High-quality electronics product with excellent features.
+283,Monitor Stand ,Home & Kitchen,KitchenAid,34.8,3.53,High-quality home & kitchen product with excellent features.
+284,USB Cable Premium,Electronics,Sony,13.7,4.9,High-quality electronics product with excellent features.
+285,Laptop Stand Pro,Clothing,H&M,31.32,4.41,High-quality clothing product with excellent features.
+286,Coffee Maker Elite,Clothing,Zara,47.71,4.49,High-quality clothing product with excellent features.
+287,Phone Case Pro,Clothing,Zara,53.99,3.43,High-quality clothing product with excellent features.
+288,Phone Case Elite,Health,Garmin,135.41,3.9,High-quality health product with excellent features.
+289,USB Cable Pro,Clothing,Zara,10.54,3.94,High-quality clothing product with excellent features.
+290,USB Cable Premium,Health,Garmin,224.25,4.71,High-quality health product with excellent features.
+291,Monitor Stand Premium,Electronics,Dell,35.28,3.99,High-quality electronics product with excellent features.
+292,Bluetooth Speaker Elite,Home & Kitchen,IKEA,36.25,5.45,High-quality home & kitchen product with excellent features.
+293,Smart Watch Elite,Books,HarperCollins,73.26,4.46,High-quality books product with excellent features.
+294,Bluetooth Speaker Pro,Sports,Reebok,140.09,4.34,High-quality sports product with excellent features.
+295,Monitor Stand Pro,Beauty,L'Oreal,38.59,4.08,High-quality beauty product with excellent features.
+296,Coffee Maker ,Electronics,Sony,46.55,4.18,High-quality electronics product with excellent features.
+297,Tablet Case Pro,Health,Garmin,103.51,4.23,High-quality health product with excellent features.
+298,Keyboard Pro,Books,Penguin,104.03,4.15,High-quality books product with excellent features.
+299,Mouse Basic,Beauty,Maybelline,54.09,3.0,High-quality beauty product with excellent features.
+300,Power Bank Elite,Beauty,L'Oreal,125.0,4.41,High-quality beauty product with excellent features.
+301,Yoga Mat Elite,Sports,Reebok,135.64,2.46,High-quality sports product with excellent features.
+302,Coffee Maker Pro,Home & Kitchen,KitchenAid,403.59,4.12,High-quality home & kitchen product with excellent features.
+303,Water Bottle Elite,Electronics,Apple,151.44,3.58,High-quality electronics product with excellent features.
+304,Coffee Maker Basic,Sports,Under Armour,92.28,3.57,High-quality sports product with excellent features.
+305,Coffee Maker Elite,Beauty,L'Oreal,26.8,5.35,High-quality beauty product with excellent features.
+306,Phone Case Pro,Beauty,MAC,41.32,4.33,High-quality beauty product with excellent features.
+307,Keyboard Basic,Sports,Nike,119.35,4.5,High-quality sports product with excellent features.
+308,Phone Case Basic,Health,NordicTrack,58.12,4.42,High-quality health product with excellent features.
+309,Yoga Mat ,Books,Penguin,553.04,4.17,High-quality books product with excellent features.
+310,Power Bank Premium,Home & Kitchen,Dyson,61.14,4.83,High-quality home & kitchen product with excellent features.
+311,Mouse Pro,Beauty,MAC,151.04,4.91,High-quality beauty product with excellent features.
+312,Water Bottle Elite,Home & Kitchen,KitchenAid,94.7,3.51,High-quality home & kitchen product with excellent features.
+313,Laptop Stand Premium,Books,Penguin,256.07,3.51,High-quality books product with excellent features.
+314,Phone Case Premium,Beauty,Sephora,67.67,3.75,High-quality beauty product with excellent features.
+315,Power Bank ,Home & Kitchen,Dyson,46.89,4.4,High-quality home & kitchen product with excellent features.
+316,Laptop Stand Elite,Home & Kitchen,IKEA,68.95,4.45,High-quality home & kitchen product with excellent features.
+317,Running Shoes Pro,Electronics,Sony,251.07,4.47,High-quality electronics product with excellent features.
+318,Mouse Pro,Health,Garmin,39.17,4.78,High-quality health product with excellent features.
+319,Bluetooth Speaker ,Electronics,LG,164.27,3.46,High-quality electronics product with excellent features.
+320,Running Shoes ,Beauty,Maybelline,90.87,4.62,High-quality beauty product with excellent features.
+321,Tablet Case Premium,Beauty,L'Oreal,37.13,5.03,High-quality beauty product with excellent features.
+322,Coffee Maker Premium,Electronics,LG,43.03,4.28,High-quality electronics product with excellent features.
+323,Water Bottle Elite,Beauty,L'Oreal,42.05,4.21,High-quality beauty product with excellent features.
+324,Coffee Maker Premium,Books,Penguin,16.71,3.34,High-quality books product with excellent features.
+325,Wireless Headphones Pro,Books,Random House,246.29,3.69,High-quality books product with excellent features.
+326,Power Bank Pro,Health,Garmin,18.55,2.91,High-quality health product with excellent features.
+327,Coffee Maker ,Sports,Nike,26.39,3.41,High-quality sports product with excellent features.
+328,Backpack Pro,Health,Fitbit,258.28,4.81,High-quality health product with excellent features.
+329,Power Bank ,Home & Kitchen,KitchenAid,25.13,5.55,High-quality home & kitchen product with excellent features.
+330,Running Shoes Premium,Electronics,LG,133.46,4.01,High-quality electronics product with excellent features.
+331,Tablet Case Elite,Clothing,Zara,4.11,5.57,High-quality clothing product with excellent features.
+332,Bluetooth Speaker ,Electronics,Dell,12.46,3.21,High-quality electronics product with excellent features.
+333,Keyboard Premium,Books,Penguin,139.02,5.66,High-quality books product with excellent features.
+334,Running Shoes Basic,Sports,Nike,199.6,4.54,High-quality sports product with excellent features.
+335,Smart Watch Premium,Electronics,LG,90.63,4.71,High-quality electronics product with excellent features.
+336,USB Cable Basic,Books,HarperCollins,106.8,4.37,High-quality books product with excellent features.
+337,Yoga Mat ,Home & Kitchen,IKEA,55.49,4.16,High-quality home & kitchen product with excellent features.
+338,Wireless Headphones ,Books,Scholastic,23.52,4.03,High-quality books product with excellent features.
+339,Mouse Pro,Health,Garmin,9.2,4.14,High-quality health product with excellent features.
+340,Running Shoes Pro,Electronics,Samsung,18.61,3.54,High-quality electronics product with excellent features.
+341,Smart Watch ,Electronics,Sony,59.85,5.04,High-quality electronics product with excellent features.
+342,Power Bank Elite,Home & Kitchen,KitchenAid,125.25,3.26,High-quality home & kitchen product with excellent features.
+343,Yoga Mat Basic,Books,Scholastic,18.59,4.76,High-quality books product with excellent features.
+344,Running Shoes Premium,Home & Kitchen,IKEA,18.72,4.07,High-quality home & kitchen product with excellent features.
+345,Tablet Case Elite,Sports,Nike,86.67,3.62,High-quality sports product with excellent features.
+346,Power Bank Basic,Beauty,MAC,55.56,3.4,High-quality beauty product with excellent features.
+347,Coffee Maker ,Home & Kitchen,KitchenAid,27.4,4.39,High-quality home & kitchen product with excellent features.
+348,Water Bottle ,Books,Penguin,10.17,4.46,High-quality books product with excellent features.
+349,Power Bank ,Sports,Adidas,49.03,4.53,High-quality sports product with excellent features.
+350,Running Shoes Premium,Home & Kitchen,Dyson,62.55,5.02,High-quality home & kitchen product with excellent features.
+351,Phone Case Pro,Electronics,Samsung,56.67,3.94,High-quality electronics product with excellent features.
+352,Tablet Case Elite,Beauty,Sephora,56.5,4.53,High-quality beauty product with excellent features.
+353,Monitor Stand Pro,Books,Penguin,52.5,4.22,High-quality books product with excellent features.
+354,USB Cable Basic,Beauty,Maybelline,24.78,3.8,High-quality beauty product with excellent features.
+355,Water Bottle Basic,Home & Kitchen,Philips,12.3,5.25,High-quality home & kitchen product with excellent features.
+356,Coffee Maker Pro,Electronics,Dell,14.41,3.78,High-quality electronics product with excellent features.
+357,Mouse Pro,Books,Scholastic,24.38,4.74,High-quality books product with excellent features.
+358,Desk Lamp Pro,Sports,Adidas,37.23,4.95,High-quality sports product with excellent features.
+359,Bluetooth Speaker ,Beauty,MAC,25.5,4.37,High-quality beauty product with excellent features.
+360,USB Cable Basic,Home & Kitchen,KitchenAid,21.69,5.49,High-quality home & kitchen product with excellent features.
+361,Yoga Mat Basic,Health,Fitbit,15.25,4.39,High-quality health product with excellent features.
+362,Coffee Maker Elite,Electronics,Samsung,94.24,4.45,High-quality electronics product with excellent features.
+363,Phone Case Premium,Home & Kitchen,IKEA,41.54,4.12,High-quality home & kitchen product with excellent features.
+364,Backpack Elite,Home & Kitchen,IKEA,52.24,4.11,High-quality home & kitchen product with excellent features.
+365,Bluetooth Speaker Premium,Home & Kitchen,Philips,131.09,5.53,High-quality home & kitchen product with excellent features.
+366,Keyboard Basic,Books,HarperCollins,28.63,3.38,High-quality books product with excellent features.
+367,Keyboard Premium,Home & Kitchen,Dyson,45.78,5.75,High-quality home & kitchen product with excellent features.
+368,Laptop Stand Basic,Clothing,Adidas,22.38,5.18,High-quality clothing product with excellent features.
+369,Phone Case ,Electronics,Apple,267.66,3.87,High-quality electronics product with excellent features.
+370,Laptop Stand Pro,Clothing,H&M,88.32,5.18,High-quality clothing product with excellent features.
+371,Backpack Premium,Home & Kitchen,Dyson,34.22,4.08,High-quality home & kitchen product with excellent features.
+372,Keyboard Basic,Books,HarperCollins,27.95,3.59,High-quality books product with excellent features.
+373,Power Bank ,Health,Fitbit,26.12,3.47,High-quality health product with excellent features.
+374,Running Shoes ,Sports,Adidas,51.73,3.74,High-quality sports product with excellent features.
+375,Bluetooth Speaker ,Electronics,LG,63.17,3.27,High-quality electronics product with excellent features.
+376,USB Cable Premium,Health,NordicTrack,69.61,4.7,High-quality health product with excellent features.
+377,Running Shoes Elite,Home & Kitchen,Dyson,6.81,4.42,High-quality home & kitchen product with excellent features.
+378,USB Cable Elite,Electronics,Samsung,170.66,3.47,High-quality electronics product with excellent features.
+379,Phone Case Elite,Books,HarperCollins,266.29,4.45,High-quality books product with excellent features.
+380,Desk Lamp Premium,Sports,Nike,24.71,4.17,High-quality sports product with excellent features.
+381,Desk Lamp Pro,Home & Kitchen,IKEA,87.39,4.25,High-quality home & kitchen product with excellent features.
+382,Laptop Stand ,Home & Kitchen,IKEA,85.69,3.65,High-quality home & kitchen product with excellent features.
+383,USB Cable Elite,Home & Kitchen,Philips,59.23,3.35,High-quality home & kitchen product with excellent features.
+384,Wireless Headphones Pro,Health,Garmin,44.74,3.66,High-quality health product with excellent features.
+385,Smart Watch Pro,Home & Kitchen,IKEA,23.96,4.94,High-quality home & kitchen product with excellent features.
+386,Wireless Headphones Elite,Beauty,Maybelline,148.91,4.57,High-quality beauty product with excellent features.
+387,Monitor Stand Basic,Books,HarperCollins,16.77,4.01,High-quality books product with excellent features.
+388,Mouse Pro,Beauty,Sephora,168.19,4.29,High-quality beauty product with excellent features.
+389,Running Shoes Premium,Beauty,Sephora,508.44,4.44,High-quality beauty product with excellent features.
+390,Running Shoes ,Health,Fitbit,60.59,4.01,High-quality health product with excellent features.
+391,USB Cable Premium,Home & Kitchen,Philips,57.14,4.11,High-quality home & kitchen product with excellent features.
+392,Monitor Stand Basic,Books,Scholastic,101.51,4.77,High-quality books product with excellent features.
+393,Laptop Stand Pro,Beauty,L'Oreal,22.78,3.4,High-quality beauty product with excellent features.
+394,Power Bank Basic,Home & Kitchen,IKEA,7.97,4.5,High-quality home & kitchen product with excellent features.
+395,Phone Case Basic,Clothing,Levi's,16.59,2.91,High-quality clothing product with excellent features.
+396,Yoga Mat Premium,Sports,Nike,73.74,5.7,High-quality sports product with excellent features.
+397,Desk Lamp Basic,Sports,Nike,49.7,4.7,High-quality sports product with excellent features.
+398,Desk Lamp Basic,Sports,Nike,54.26,4.14,High-quality sports product with excellent features.
+399,Water Bottle Basic,Electronics,LG,125.35,4.03,High-quality electronics product with excellent features.
+400,Running Shoes Basic,Sports,Under Armour,65.33,4.39,High-quality sports product with excellent features.

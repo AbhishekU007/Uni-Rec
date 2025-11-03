@@ -1,0 +1,25 @@
+{
+  "1": {
+    "id": 1,
+    "internal_user_id": 1,
+    "email": "abhishekupadhyay0007@gmail.com",
+    "username": "lazyabhishek",
+    "password": "$2b$12$dV1VPK465ensArAvgkTQ.OKuQbaw4631dmXabKUM10asAyWoF.1Fm",
+    "preferences": {
+      "favorite_genres": [
+        "Documentary"
+      ],
+      "preferred_categories": [
+        "Health"
+      ],
+      "music_preferences": [
+        "Country"
+      ],
+      "learning_topics": [
+        "Photography"
+      ]
+    },
+    "created_at": "2025-11-03T00:11:34.599412",
+    "last_login": "2025-11-03T14:15:38.875897"
+  }
+}

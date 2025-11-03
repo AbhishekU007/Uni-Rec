@@ -1,0 +1,201 @@
+course_id,title,instructor,topic,level,duration,rating,description,prerequisites
+1,Web Development Bootcamp,Dr. Lisa Anderson,Programming,Intermediate,18,4.87,Comprehensive intermediate course on programming.,Previous Programming experience
+2,JavaScript for Beginners,Prof. Michael Chen,Programming,Intermediate,13,5.39,Comprehensive intermediate course on programming.,Previous Programming experience
+3,Python for Data Analysis,Prof. Michael Chen,Programming,Advanced,7,3.67,Comprehensive advanced course on programming.,Previous Programming experience
+4,Web Development Bootcamp,Prof. James Wilson,Programming,Advanced,50,4.24,Comprehensive advanced course on programming.,Basic knowledge recommended
+5,JavaScript for Beginners,Prof. David Martinez,Programming,Beginner,24,4.13,Comprehensive beginner course on programming.,Previous Programming experience
+6,Web Development Bootcamp,Dr. Emily Rodriguez,Programming,Intermediate,7,4.86,Comprehensive intermediate course on programming.,None
+7,iOS App Development,Dr. Lisa Anderson,Programming,Beginner,40,3.97,Comprehensive beginner course on programming.,Basic knowledge recommended
+8,Android Development with Kotlin,Prof. Michael Chen,Programming,Intermediate,32,4.88,Comprehensive intermediate course on programming.,None
+9,iOS App Development,Dr. Sarah Johnson,Programming,Intermediate,15,5.19,Comprehensive intermediate course on programming.,Previous Programming experience
+10,Software Engineering Principles,Dr. Emily Rodriguez,Programming,Intermediate,23,4.85,Comprehensive intermediate course on programming.,None
+11,Introduction to Python,Prof. James Wilson,Programming,Advanced,30,4.64,Comprehensive advanced course on programming.,Basic knowledge recommended
+12,Full Stack JavaScript,Prof. Michael Chen,Programming,Advanced,15,4.01,Comprehensive advanced course on programming.,Basic knowledge recommended
+13,iOS App Development,Dr. Jennifer Brown,Programming,Advanced,30,4.08,Comprehensive advanced course on programming.,Previous Programming experience
+14,Web Development Bootcamp,Dr. Emily Rodriguez,Programming,Intermediate,5,5.12,Comprehensive intermediate course on programming.,None
+15,Web Development Bootcamp,Dr. Sarah Johnson,Programming,Advanced,37,4.89,Comprehensive advanced course on programming.,Basic knowledge recommended
+16,Software Engineering Principles,Dr. Lisa Anderson,Programming,Advanced,24,4.48,Comprehensive advanced course on programming.,None
+17,Software Engineering Principles,Dr. Lisa Anderson,Programming,Intermediate,40,4.29,Comprehensive intermediate course on programming.,None
+18,Web Development Bootcamp,Dr. Sarah Johnson,Programming,Beginner,39,3.49,Comprehensive beginner course on programming.,None
+19,Introduction to Python,Dr. Emily Rodriguez,Programming,Intermediate,22,3.96,Comprehensive intermediate course on programming.,None
+20,Introduction to Python,Prof. James Wilson,Programming,Intermediate,18,5.46,Comprehensive intermediate course on programming.,Previous Programming experience
+21,Introduction to Python,Prof. David Martinez,Programming,Beginner,45,3.86,Comprehensive beginner course on programming.,Previous Programming experience
+22,C++ Mastery,Prof. Michael Chen,Programming,Intermediate,50,4.59,Comprehensive intermediate course on programming.,Previous Programming experience
+23,Software Engineering Principles,Dr. Emily Rodriguez,Programming,Intermediate,31,5.0,Comprehensive intermediate course on programming.,Previous Programming experience
+24,C++ Mastery,Dr. Sarah Johnson,Programming,Intermediate,45,3.87,Comprehensive intermediate course on programming.,None
+25,Web Development Bootcamp,Dr. Lisa Anderson,Programming,Intermediate,16,4.59,Comprehensive intermediate course on programming.,Basic knowledge recommended
+26,Full Stack JavaScript,Prof. Michael Chen,Programming,Beginner,49,4.97,Comprehensive beginner course on programming.,Basic knowledge recommended
+27,Java Programming Fundamentals,Prof. James Wilson,Programming,Advanced,33,4.51,Comprehensive advanced course on programming.,None
+28,Java Programming Fundamentals,Prof. James Wilson,Programming,Intermediate,42,5.93,Comprehensive intermediate course on programming.,Previous Programming experience
+29,Advanced React Development,Prof. Robert Taylor,Programming,Intermediate,19,3.67,Comprehensive intermediate course on programming.,Previous Programming experience
+30,Python for Data Science,Prof. David Martinez,Data Science,Advanced,14,5.03,Comprehensive advanced course on data science.,Basic knowledge recommended
+31,Natural Language Processing,Dr. Emily Rodriguez,Data Science,Beginner,34,4.41,Comprehensive beginner course on data science.,None
+32,Statistical Analysis,Prof. Robert Taylor,Data Science,Beginner,16,4.89,Comprehensive beginner course on data science.,Previous Data Science experience
+33,Machine Learning Fundamentals,Dr. Lisa Anderson,Data Science,Intermediate,15,4.72,Comprehensive intermediate course on data science.,None
+34,Statistical Analysis,Prof. Michael Chen,Data Science,Intermediate,14,4.13,Comprehensive intermediate course on data science.,None
+35,Statistical Analysis,Prof. Robert Taylor,Data Science,Intermediate,46,4.61,Comprehensive intermediate course on data science.,Basic knowledge recommended
+36,Computer Vision Basics,Dr. Emily Rodriguez,Data Science,Beginner,5,3.57,Comprehensive beginner course on data science.,Previous Data Science experience
+37,Python for Data Science,Dr. Jennifer Brown,Data Science,Beginner,6,4.8,Comprehensive beginner course on data science.,None
+38,Machine Learning Fundamentals,Dr. Emily Rodriguez,Data Science,Beginner,20,4.65,Comprehensive beginner course on data science.,None
+39,Deep Learning with TensorFlow,Dr. Sarah Johnson,Data Science,Intermediate,5,4.82,Comprehensive intermediate course on data science.,None
+40,Data Visualization with Tableau,Prof. Michael Chen,Data Science,Advanced,17,5.03,Comprehensive advanced course on data science.,None
+41,Natural Language Processing,Dr. Emily Rodriguez,Data Science,Intermediate,24,4.68,Comprehensive intermediate course on data science.,Basic knowledge recommended
+42,Deep Learning with TensorFlow,Prof. James Wilson,Data Science,Intermediate,8,4.57,Comprehensive intermediate course on data science.,Previous Data Science experience
+43,Big Data Processing,Prof. Michael Chen,Data Science,Advanced,6,4.06,Comprehensive advanced course on data science.,None
+44,Computer Vision Basics,Dr. Lisa Anderson,Data Science,Beginner,11,4.14,Comprehensive beginner course on data science.,Previous Data Science experience
+45,Deep Learning with TensorFlow,Dr. Sarah Johnson,Data Science,Intermediate,19,5.09,Comprehensive intermediate course on data science.,None
+46,Python for Data Science,Dr. Jennifer Brown,Data Science,Beginner,14,5.22,Comprehensive beginner course on data science.,Basic knowledge recommended
+47,Big Data Processing,Prof. James Wilson,Data Science,Advanced,48,4.38,Comprehensive advanced course on data science.,Basic knowledge recommended
+48,Data Analytics with SQL,Prof. Robert Taylor,Data Science,Advanced,15,4.52,Comprehensive advanced course on data science.,None
+49,Data Analytics with SQL,Dr. Lisa Anderson,Data Science,Beginner,27,4.05,Comprehensive beginner course on data science.,None
+50,Data Visualization with Tableau,Prof. Michael Chen,Data Science,Advanced,28,5.09,Comprehensive advanced course on data science.,None
+51,Deep Learning with TensorFlow,Dr. Emily Rodriguez,Data Science,Beginner,32,4.83,Comprehensive beginner course on data science.,Previous Data Science experience
+52,Deep Learning with TensorFlow,Dr. Jennifer Brown,Data Science,Intermediate,14,5.47,Comprehensive intermediate course on data science.,Previous Data Science experience
+53,Big Data Processing,Dr. Lisa Anderson,Data Science,Advanced,27,4.06,Comprehensive advanced course on data science.,None
+54,Natural Language Processing,Prof. David Martinez,Data Science,Intermediate,21,4.31,Comprehensive intermediate course on data science.,Previous Data Science experience
+55,Machine Learning Fundamentals,Dr. Emily Rodriguez,Data Science,Beginner,46,4.62,Comprehensive beginner course on data science.,None
+56,Deep Learning with TensorFlow,Dr. Jennifer Brown,Data Science,Intermediate,33,4.82,Comprehensive intermediate course on data science.,Previous Data Science experience
+57,Data Analytics with SQL,Prof. Michael Chen,Data Science,Intermediate,41,4.39,Comprehensive intermediate course on data science.,Basic knowledge recommended
+58,Big Data Processing,Dr. Emily Rodriguez,Data Science,Advanced,10,4.06,Comprehensive advanced course on data science.,Basic knowledge recommended
+59,Entrepreneurship 101,Dr. Jennifer Brown,Business,Beginner,27,4.94,Comprehensive beginner course on business.,Basic knowledge recommended
+60,Leadership Development,Prof. Robert Taylor,Business,Intermediate,49,4.86,Comprehensive intermediate course on business.,Basic knowledge recommended
+61,Business Communication,Dr. Emily Rodriguez,Business,Advanced,46,4.04,Comprehensive advanced course on business.,None
+62,Leadership Development,Prof. Robert Taylor,Business,Intermediate,39,5.18,Comprehensive intermediate course on business.,Previous Business experience
+63,Operations Management,Prof. James Wilson,Business,Intermediate,29,5.09,Comprehensive intermediate course on business.,None
+64,Leadership Development,Prof. James Wilson,Business,Advanced,49,4.57,Comprehensive advanced course on business.,None
+65,Business Communication,Dr. Sarah Johnson,Business,Beginner,18,4.54,Comprehensive beginner course on business.,None
+66,Operations Management,Prof. Robert Taylor,Business,Intermediate,13,4.78,Comprehensive intermediate course on business.,None
+67,Business Communication,Prof. David Martinez,Business,Beginner,13,4.07,Comprehensive beginner course on business.,Basic knowledge recommended
+68,Entrepreneurship 101,Dr. Jennifer Brown,Business,Intermediate,20,4.52,Comprehensive intermediate course on business.,None
+69,Business Analytics,Dr. Emily Rodriguez,Business,Beginner,12,3.42,Comprehensive beginner course on business.,Previous Business experience
+70,Entrepreneurship 101,Dr. Jennifer Brown,Business,Advanced,6,4.94,Comprehensive advanced course on business.,Previous Business experience
+71,Business Communication,Dr. Sarah Johnson,Business,Intermediate,49,3.72,Comprehensive intermediate course on business.,None
+72,Strategic Management,Prof. Robert Taylor,Business,Advanced,43,5.25,Comprehensive advanced course on business.,None
+73,Entrepreneurship 101,Prof. David Martinez,Business,Beginner,14,4.33,Comprehensive beginner course on business.,None
+74,Strategic Management,Dr. Sarah Johnson,Business,Beginner,41,4.39,Comprehensive beginner course on business.,Basic knowledge recommended
+75,Entrepreneurship 101,Prof. Robert Taylor,Business,Beginner,13,4.19,Comprehensive beginner course on business.,Previous Business experience
+76,Project Management Essentials,Prof. Robert Taylor,Business,Advanced,31,4.36,Comprehensive advanced course on business.,Previous Business experience
+77,Marketing Management,Dr. Sarah Johnson,Business,Intermediate,23,5.21,Comprehensive intermediate course on business.,None
+78,Business Analytics,Dr. Sarah Johnson,Business,Beginner,43,3.26,Comprehensive beginner course on business.,None
+79,Entrepreneurship 101,Dr. Sarah Johnson,Business,Advanced,30,5.14,Comprehensive advanced course on business.,Basic knowledge recommended
+80,Marketing Management,Dr. Lisa Anderson,Business,Advanced,41,4.67,Comprehensive advanced course on business.,Previous Business experience
+81,Financial Accounting,Dr. Jennifer Brown,Business,Intermediate,15,3.9,Comprehensive intermediate course on business.,Basic knowledge recommended
+82,Operations Management,Dr. Jennifer Brown,Business,Beginner,13,3.96,Comprehensive beginner course on business.,Previous Business experience
+83,Leadership Development,Dr. Sarah Johnson,Business,Beginner,19,5.34,Comprehensive beginner course on business.,Basic knowledge recommended
+84,Operations Management,Prof. Michael Chen,Business,Beginner,49,4.03,Comprehensive beginner course on business.,Basic knowledge recommended
+85,Business Communication,Dr. Jennifer Brown,Business,Intermediate,29,3.92,Comprehensive intermediate course on business.,None
+86,Business Communication,Dr. Jennifer Brown,Business,Beginner,17,5.07,Comprehensive beginner course on business.,Basic knowledge recommended
+87,Strategic Management,Prof. Michael Chen,Business,Beginner,28,4.67,Comprehensive beginner course on business.,Previous Business experience
+88,UI/UX Design Masterclass,Prof. James Wilson,Design,Intermediate,23,4.03,Comprehensive intermediate course on design.,None
+89,Graphic Design Fundamentals,Prof. Michael Chen,Design,Advanced,18,4.61,Comprehensive advanced course on design.,Previous Design experience
+90,Figma for Beginners,Prof. James Wilson,Design,Beginner,40,3.99,Comprehensive beginner course on design.,None
+91,UI/UX Design Masterclass,Prof. James Wilson,Design,Advanced,22,5.05,Comprehensive advanced course on design.,None
+92,UI/UX Design Masterclass,Prof. Robert Taylor,Design,Advanced,7,5.03,Comprehensive advanced course on design.,None
+93,Graphic Design Fundamentals,Dr. Lisa Anderson,Design,Intermediate,5,4.77,Comprehensive intermediate course on design.,Basic knowledge recommended
+94,Brand Identity Design,Prof. James Wilson,Design,Intermediate,25,4.68,Comprehensive intermediate course on design.,Basic knowledge recommended
+95,Typography Essentials,Dr. Emily Rodriguez,Design,Advanced,49,5.38,Comprehensive advanced course on design.,Previous Design experience
+96,Typography Essentials,Dr. Jennifer Brown,Design,Beginner,37,4.5,Comprehensive beginner course on design.,None
+97,Product Design Thinking,Dr. Sarah Johnson,Design,Advanced,42,3.91,Comprehensive advanced course on design.,Basic knowledge recommended
+98,UI/UX Design Masterclass,Dr. Lisa Anderson,Design,Intermediate,15,4.72,Comprehensive intermediate course on design.,None
+99,Motion Graphics,Prof. Michael Chen,Design,Advanced,45,5.54,Comprehensive advanced course on design.,None
+100,Adobe Photoshop Mastery,Prof. James Wilson,Design,Advanced,48,3.99,Comprehensive advanced course on design.,Previous Design experience
+101,Product Design Thinking,Prof. David Martinez,Design,Beginner,33,4.32,Comprehensive beginner course on design.,None
+102,Figma for Beginners,Prof. David Martinez,Design,Intermediate,44,4.71,Comprehensive intermediate course on design.,Basic knowledge recommended
+103,Brand Identity Design,Prof. James Wilson,Design,Beginner,18,4.47,Comprehensive beginner course on design.,Previous Design experience
+104,Graphic Design Fundamentals,Dr. Emily Rodriguez,Design,Advanced,41,4.01,Comprehensive advanced course on design.,Previous Design experience
+105,Graphic Design Fundamentals,Dr. Sarah Johnson,Design,Intermediate,14,5.06,Comprehensive intermediate course on design.,Basic knowledge recommended
+106,Graphic Design Fundamentals,Prof. Robert Taylor,Design,Advanced,11,5.66,Comprehensive advanced course on design.,Basic knowledge recommended
+107,Product Design Thinking,Dr. Lisa Anderson,Design,Intermediate,15,4.6,Comprehensive intermediate course on design.,None
+108,Typography Essentials,Prof. David Martinez,Design,Intermediate,10,4.05,Comprehensive intermediate course on design.,None
+109,Motion Graphics,Dr. Lisa Anderson,Design,Beginner,35,3.73,Comprehensive beginner course on design.,Basic knowledge recommended
+110,Product Design Thinking,Prof. Michael Chen,Design,Intermediate,41,4.63,Comprehensive intermediate course on design.,Basic knowledge recommended
+111,Typography Essentials,Dr. Lisa Anderson,Design,Beginner,30,5.05,Comprehensive beginner course on design.,Basic knowledge recommended
+112,Product Design Thinking,Prof. Robert Taylor,Design,Advanced,28,4.74,Comprehensive advanced course on design.,Previous Design experience
+113,Typography Essentials,Prof. David Martinez,Design,Advanced,10,4.5,Comprehensive advanced course on design.,Previous Design experience
+114,User Experience Research,Prof. Robert Taylor,Design,Intermediate,21,4.21,Comprehensive intermediate course on design.,Previous Design experience
+115,UI/UX Design Masterclass,Prof. James Wilson,Design,Beginner,49,3.95,Comprehensive beginner course on design.,Previous Design experience
+116,Product Design Thinking,Prof. Michael Chen,Design,Beginner,23,4.92,Comprehensive beginner course on design.,Basic knowledge recommended
+117,Influencer Marketing,Prof. Michael Chen,Marketing,Beginner,19,4.96,Comprehensive beginner course on marketing.,Basic knowledge recommended
+118,Social Media Marketing,Prof. David Martinez,Marketing,Intermediate,34,3.73,Comprehensive intermediate course on marketing.,Basic knowledge recommended
+119,Growth Hacking Techniques,Prof. Robert Taylor,Marketing,Advanced,11,5.29,Comprehensive advanced course on marketing.,None
+120,Social Media Marketing,Dr. Jennifer Brown,Marketing,Beginner,32,4.79,Comprehensive beginner course on marketing.,None
+121,Marketing Analytics,Prof. Michael Chen,Marketing,Intermediate,25,5.2,Comprehensive intermediate course on marketing.,Basic knowledge recommended
+122,Brand Strategy,Prof. James Wilson,Marketing,Advanced,49,3.83,Comprehensive advanced course on marketing.,Previous Marketing experience
+123,Social Media Marketing,Dr. Lisa Anderson,Marketing,Intermediate,34,3.82,Comprehensive intermediate course on marketing.,None
+124,Content Marketing Mastery,Prof. Robert Taylor,Marketing,Advanced,14,4.43,Comprehensive advanced course on marketing.,Previous Marketing experience
+125,Marketing Analytics,Dr. Sarah Johnson,Marketing,Beginner,43,4.75,Comprehensive beginner course on marketing.,Basic knowledge recommended
+126,Marketing Analytics,Dr. Jennifer Brown,Marketing,Beginner,35,5.4,Comprehensive beginner course on marketing.,None
+127,SEO Optimization,Dr. Sarah Johnson,Marketing,Beginner,48,4.85,Comprehensive beginner course on marketing.,Basic knowledge recommended
+128,Email Marketing Excellence,Dr. Emily Rodriguez,Marketing,Intermediate,10,4.38,Comprehensive intermediate course on marketing.,None
+129,Email Marketing Excellence,Dr. Jennifer Brown,Marketing,Beginner,10,3.99,Comprehensive beginner course on marketing.,Basic knowledge recommended
+130,Brand Strategy,Dr. Jennifer Brown,Marketing,Advanced,38,5.12,Comprehensive advanced course on marketing.,None
+131,Email Marketing Excellence,Dr. Emily Rodriguez,Marketing,Advanced,8,4.02,Comprehensive advanced course on marketing.,None
+132,Marketing Analytics,Dr. Lisa Anderson,Marketing,Intermediate,15,5.31,Comprehensive intermediate course on marketing.,None
+133,Influencer Marketing,Prof. Robert Taylor,Marketing,Intermediate,35,4.36,Comprehensive intermediate course on marketing.,Previous Marketing experience
+134,Content Marketing Mastery,Dr. Jennifer Brown,Marketing,Advanced,27,5.3,Comprehensive advanced course on marketing.,Previous Marketing experience
+135,Influencer Marketing,Dr. Sarah Johnson,Marketing,Advanced,40,4.84,Comprehensive advanced course on marketing.,Previous Marketing experience
+136,Social Media Marketing,Dr. Emily Rodriguez,Marketing,Beginner,25,4.43,Comprehensive beginner course on marketing.,Previous Marketing experience
+137,Marketing Analytics,Dr. Sarah Johnson,Marketing,Advanced,14,4.24,Comprehensive advanced course on marketing.,Basic knowledge recommended
+138,Brand Strategy,Prof. David Martinez,Marketing,Beginner,12,4.33,Comprehensive beginner course on marketing.,Previous Marketing experience
+139,Email Marketing Excellence,Dr. Sarah Johnson,Marketing,Intermediate,33,4.71,Comprehensive intermediate course on marketing.,None
+140,Brand Strategy,Prof. Michael Chen,Marketing,Advanced,7,4.54,Comprehensive advanced course on marketing.,None
+141,SEO Optimization,Dr. Jennifer Brown,Marketing,Advanced,49,4.2,Comprehensive advanced course on marketing.,Previous Marketing experience
+142,Influencer Marketing,Prof. James Wilson,Marketing,Beginner,27,4.42,Comprehensive beginner course on marketing.,None
+143,Digital Marketing Strategy,Prof. David Martinez,Marketing,Beginner,28,4.54,Comprehensive beginner course on marketing.,None
+144,Email Marketing Excellence,Prof. Michael Chen,Marketing,Intermediate,49,3.44,Comprehensive intermediate course on marketing.,Basic knowledge recommended
+145,Night Photography Techniques,Dr. Jennifer Brown,Photography,Advanced,31,4.73,Comprehensive advanced course on photography.,Basic knowledge recommended
+146,Drone Photography,Dr. Jennifer Brown,Photography,Intermediate,38,4.01,Comprehensive intermediate course on photography.,Basic knowledge recommended
+147,Landscape Photography Mastery,Prof. Robert Taylor,Photography,Beginner,32,3.92,Comprehensive beginner course on photography.,Basic knowledge recommended
+148,Drone Photography,Dr. Emily Rodriguez,Photography,Beginner,39,3.66,Comprehensive beginner course on photography.,Basic knowledge recommended
+149,Wildlife Photography,Dr. Jennifer Brown,Photography,Intermediate,45,3.6,Comprehensive intermediate course on photography.,Basic knowledge recommended
+150,Portrait Photography,Prof. Michael Chen,Photography,Advanced,11,3.82,Comprehensive advanced course on photography.,None
+151,Photography Essentials,Dr. Jennifer Brown,Photography,Advanced,11,4.15,Comprehensive advanced course on photography.,Basic knowledge recommended
+152,Drone Photography,Prof. Michael Chen,Photography,Advanced,45,5.48,Comprehensive advanced course on photography.,Basic knowledge recommended
+153,Photography Essentials,Dr. Lisa Anderson,Photography,Advanced,31,4.24,Comprehensive advanced course on photography.,None
+154,Night Photography Techniques,Dr. Jennifer Brown,Photography,Beginner,12,4.59,Comprehensive beginner course on photography.,None
+155,Portrait Photography,Prof. David Martinez,Photography,Intermediate,34,4.7,Comprehensive intermediate course on photography.,Basic knowledge recommended
+156,Street Photography,Dr. Sarah Johnson,Photography,Advanced,28,4.57,Comprehensive advanced course on photography.,None
+157,Wildlife Photography,Dr. Lisa Anderson,Photography,Advanced,47,4.46,Comprehensive advanced course on photography.,Basic knowledge recommended
+158,Street Photography,Prof. James Wilson,Photography,Intermediate,5,3.9,Comprehensive intermediate course on photography.,Basic knowledge recommended
+159,Photography Essentials,Dr. Sarah Johnson,Photography,Beginner,14,5.23,Comprehensive beginner course on photography.,Basic knowledge recommended
+160,Commercial Photography,Prof. David Martinez,Photography,Advanced,15,5.4,Comprehensive advanced course on photography.,Previous Photography experience
+161,Photo Editing with Lightroom,Dr. Jennifer Brown,Photography,Intermediate,17,3.66,Comprehensive intermediate course on photography.,Previous Photography experience
+162,Street Photography,Dr. Sarah Johnson,Photography,Advanced,41,3.99,Comprehensive advanced course on photography.,Basic knowledge recommended
+163,Street Photography,Dr. Emily Rodriguez,Photography,Beginner,30,4.36,Comprehensive beginner course on photography.,Basic knowledge recommended
+164,Landscape Photography Mastery,Dr. Jennifer Brown,Photography,Advanced,19,4.02,Comprehensive advanced course on photography.,None
+165,Landscape Photography Mastery,Prof. Michael Chen,Photography,Advanced,45,4.75,Comprehensive advanced course on photography.,Previous Photography experience
+166,Wildlife Photography,Dr. Emily Rodriguez,Photography,Intermediate,25,4.14,Comprehensive intermediate course on photography.,None
+167,Portrait Photography,Dr. Sarah Johnson,Photography,Beginner,32,5.58,Comprehensive beginner course on photography.,None
+168,Landscape Photography Mastery,Dr. Sarah Johnson,Photography,Advanced,44,5.1,Comprehensive advanced course on photography.,Previous Photography experience
+169,Portrait Photography,Dr. Jennifer Brown,Photography,Advanced,6,4.61,Comprehensive advanced course on photography.,Previous Photography experience
+170,Landscape Photography Mastery,Prof. Robert Taylor,Photography,Advanced,45,5.01,Comprehensive advanced course on photography.,Previous Photography experience
+171,Landscape Photography Mastery,Prof. James Wilson,Photography,Intermediate,46,5.05,Comprehensive intermediate course on photography.,None
+172,Photo Editing with Lightroom,Prof. James Wilson,Photography,Intermediate,29,4.22,Comprehensive intermediate course on photography.,Basic knowledge recommended
+173,Spanish for Travelers,Dr. Lisa Anderson,Languages,Advanced,10,4.09,Comprehensive advanced course on languages.,None
+174,Spanish for Travelers,Prof. Michael Chen,Languages,Advanced,12,4.54,Comprehensive advanced course on languages.,Basic knowledge recommended
+175,French for Beginners,Prof. Michael Chen,Languages,Advanced,14,4.93,Comprehensive advanced course on languages.,Basic knowledge recommended
+176,Mandarin Chinese Basics,Prof. Michael Chen,Languages,Intermediate,9,4.57,Comprehensive intermediate course on languages.,Basic knowledge recommended
+177,Japanese Language Fundamentals,Dr. Jennifer Brown,Languages,Intermediate,11,3.71,Comprehensive intermediate course on languages.,Basic knowledge recommended
+178,Arabic Reading and Writing,Prof. Michael Chen,Languages,Beginner,36,4.1,Comprehensive beginner course on languages.,Previous Languages experience
+179,Japanese Language Fundamentals,Dr. Jennifer Brown,Languages,Beginner,29,4.46,Comprehensive beginner course on languages.,Basic knowledge recommended
+180,Portuguese Essentials,Dr. Emily Rodriguez,Languages,Advanced,16,4.46,Comprehensive advanced course on languages.,Basic knowledge recommended
+181,Mandarin Chinese Basics,Dr. Sarah Johnson,Languages,Beginner,12,5.49,Comprehensive beginner course on languages.,Basic knowledge recommended
+182,Portuguese Essentials,Dr. Sarah Johnson,Languages,Intermediate,15,3.81,Comprehensive intermediate course on languages.,Previous Languages experience
+183,German Conversation,Prof. Michael Chen,Languages,Advanced,17,4.75,Comprehensive advanced course on languages.,Previous Languages experience
+184,Korean Language Basics,Dr. Sarah Johnson,Languages,Beginner,38,5.24,Comprehensive beginner course on languages.,Previous Languages experience
+185,Japanese Language Fundamentals,Prof. David Martinez,Languages,Beginner,12,5.64,Comprehensive beginner course on languages.,None
+186,Italian for Tourists,Dr. Emily Rodriguez,Languages,Beginner,19,4.3,Comprehensive beginner course on languages.,None
+187,Mandarin Chinese Basics,Dr. Lisa Anderson,Languages,Advanced,22,4.75,Comprehensive advanced course on languages.,Basic knowledge recommended
+188,French for Beginners,Prof. David Martinez,Languages,Beginner,50,4.78,Comprehensive beginner course on languages.,Previous Languages experience
+189,German Conversation,Prof. Robert Taylor,Languages,Advanced,36,4.6,Comprehensive advanced course on languages.,Basic knowledge recommended
+190,Arabic Reading and Writing,Prof. James Wilson,Languages,Advanced,21,4.45,Comprehensive advanced course on languages.,None
+191,German Conversation,Dr. Jennifer Brown,Languages,Beginner,11,4.72,Comprehensive beginner course on languages.,Previous Languages experience
+192,German Conversation,Dr. Emily Rodriguez,Languages,Advanced,18,3.23,Comprehensive advanced course on languages.,Previous Languages experience
+193,Arabic Reading and Writing,Prof. Robert Taylor,Languages,Intermediate,32,4.84,Comprehensive intermediate course on languages.,Previous Languages experience
+194,German Conversation,Prof. David Martinez,Languages,Advanced,44,4.56,Comprehensive advanced course on languages.,None
+195,Arabic Reading and Writing,Dr. Jennifer Brown,Languages,Advanced,17,4.39,Comprehensive advanced course on languages.,Previous Languages experience
+196,Italian for Tourists,Prof. Michael Chen,Languages,Intermediate,33,5.52,Comprehensive intermediate course on languages.,None
+197,Korean Language Basics,Dr. Lisa Anderson,Languages,Beginner,42,4.16,Comprehensive beginner course on languages.,Basic knowledge recommended
+198,Korean Language Basics,Prof. David Martinez,Languages,Intermediate,30,4.3,Comprehensive intermediate course on languages.,None
+199,Mandarin Chinese Basics,Prof. David Martinez,Languages,Beginner,32,5.5,Comprehensive beginner course on languages.,None
+200,Japanese Language Fundamentals,Prof. Michael Chen,Languages,Intermediate,18,4.08,Comprehensive intermediate course on languages.,Previous Languages experience

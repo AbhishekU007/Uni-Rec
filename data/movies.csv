@@ -1,0 +1,501 @@
+movie_id,title,genres,cast,director,year,rating,description
+1,Mad Max: Fury Road 2005,"Drama, Action, Romance","Robert Downey Jr., Leonardo DiCaprio",Bong Joon-ho,2024,4.2,A captivating story about adventure.
+2,The Dark Knight 2003,"Thriller, Action, Documentary","Denzel Washington, Emma Stone",Christopher Nolan,2002,3.69,A captivating story about redemption.
+3,Joker 1990,"Sci-Fi, Documentary","Cate Blanchett, Brad Pitt",Denis Villeneuve,2007,4.32,A captivating story about love.
+4,Joker 1995,Romance,"Leonardo DiCaprio, Christian Bale, Ryan Gosling",Taika Waititi,2006,5.02,A captivating story about adventure.
+5,Scarface 1995,"Documentary, Horror, Action","Meryl Streep, Ryan Gosling, Emma Stone, Christian Bale",Taika Waititi,2002,3.61,A captivating story about adventure.
+6,Goodfellas 1995,Sci-Fi,"Leonardo DiCaprio, Brad Pitt",Ridley Scott,2019,3.61,A captivating story about mystery.
+7,Blade Runner 2049 2003,Romance,"Meryl Streep, Ryan Gosling, Leonardo DiCaprio, Robert Downey Jr.",Christopher McQuarrie,2005,5.06,A captivating story about love.
+8,The Matrix 2004,"Thriller, Comedy","Christian Bale, Tom Hanks, Scarlett Johansson, Ryan Gosling",Denis Villeneuve,2015,4.41,A captivating story about mystery.
+9,Parasite 2010,Sci-Fi,"Ryan Gosling, Jennifer Lawrence",James Cameron,2019,3.42,A captivating story about love.
+10,Dune 2024,"Comedy, Drama","Cate Blanchett, Emma Stone, Brad Pitt",Taika Waititi,2015,4.23,A captivating story about mystery.
+11,Mad Max: Fury Road 2021,Comedy,"Tom Hanks, Leonardo DiCaprio",Quentin Tarantino,2000,3.43,A captivating story about heroism.
+12,The Departed 2023,"Drama, Sci-Fi, Thriller","Denzel Washington, Tom Hanks, Leonardo DiCaprio",Bong Joon-ho,2024,3.43,A captivating story about mystery.
+13,The Godfather 2000,"Romance, Action, Comedy","Tom Hanks, Meryl Streep, Denzel Washington",Quentin Tarantino,2022,3.99,A captivating story about adventure.
+14,Avatar 2002,"Horror, Thriller, Romance","Christian Bale, Robert Downey Jr.",Christopher McQuarrie,2023,2.27,A captivating story about adventure.
+15,Before Sunrise 2013,"Romance, Sci-Fi, Action","Scarlett Johansson, Tom Hanks, Cate Blanchett",Taika Waititi,1995,2.42,A captivating story about adventure.
+16,The Dark Knight 1998,"Documentary, Thriller, Action","Ryan Gosling, Jennifer Lawrence",Christopher McQuarrie,2000,3.35,A captivating story about mystery.
+17,The Godfather 2009,"Thriller, Drama, Horror","Ryan Gosling, Cate Blanchett, Christian Bale",David Fincher,2023,2.99,A captivating story about heroism.
+18,The Notebook 1994,Sci-Fi,"Tom Hanks, Emma Stone, Denzel Washington",Martin Scorsese,2004,4.05,A captivating story about adventure.
+19,Before Sunrise 1994,Action,"Christian Bale, Leonardo DiCaprio",Christopher McQuarrie,2005,3.07,A captivating story about mystery.
+20,Get Out 2020,"Documentary, Drama, Horror","Jennifer Lawrence, Brad Pitt",Martin Scorsese,1996,2.67,A captivating story about adventure.
+21,The Matrix 2019,"Thriller, Comedy, Sci-Fi","Tom Hanks, Ryan Gosling, Leonardo DiCaprio, Cate Blanchett",James Cameron,2011,4.97,A captivating story about adventure.
+22,Joker 2024,Sci-Fi,"Robert Downey Jr., Brad Pitt, Cate Blanchett",Ridley Scott,2019,3.62,A captivating story about love.
+23,La La Land 1996,Documentary,"Ryan Gosling, Denzel Washington",Christopher Nolan,1995,3.85,A captivating story about love.
+24,The Conjuring 2020,Thriller,"Brad Pitt, Tom Hanks",Quentin Tarantino,2014,2.66,A captivating story about adventure.
+25,Get Out 2008,"Horror, Thriller","Cate Blanchett, Denzel Washington, Jennifer Lawrence",Quentin Tarantino,2002,3.36,A captivating story about mystery.
+26,La La Land 2024,Action,"Cate Blanchett, Christian Bale",Christopher Nolan,1993,3.89,A captivating story about redemption.
+27,Parasite 1995,"Comedy, Action","Leonardo DiCaprio, Emma Stone",Steven Spielberg,2005,2.88,A captivating story about heroism.
+28,Titanic 1992,Sci-Fi,"Leonardo DiCaprio, Brad Pitt, Emma Stone, Denzel Washington",Denis Villeneuve,2006,4.1,A captivating story about love.
+29,Get Out 1998,"Romance, Drama, Comedy","Ryan Gosling, Meryl Streep, Jennifer Lawrence, Christian Bale",Steven Spielberg,1990,3.32,A captivating story about heroism.
+30,Titanic 2022,"Drama, Action, Horror","Robert Downey Jr., Christian Bale, Leonardo DiCaprio",Martin Scorsese,2013,3.57,A captivating story about mystery.
+31,Hereditary 2009,Documentary,"Ryan Gosling, Denzel Washington, Tom Hanks, Cate Blanchett",Ridley Scott,1996,3.32,A captivating story about love.
+32,Goodfellas 1999,"Drama, Action","Meryl Streep, Emma Stone, Scarlett Johansson",Greta Gerwig,2011,5.28,A captivating story about love.
+33,The Conjuring 1993,"Horror, Documentary, Sci-Fi","Ryan Gosling, Brad Pitt",Ridley Scott,1992,3.79,A captivating story about adventure.
+34,Heat 2000,"Comedy, Romance","Jennifer Lawrence, Denzel Washington, Brad Pitt, Ryan Gosling",Christopher Nolan,1997,2.95,A captivating story about adventure.
+35,Scream 1999,"Comedy, Horror, Action","Robert Downey Jr., Tom Hanks, Meryl Streep",Denis Villeneuve,1992,4.46,A captivating story about mystery.
+36,Get Out 2012,Sci-Fi,"Brad Pitt, Emma Stone, Robert Downey Jr., Scarlett Johansson",Quentin Tarantino,2001,2.82,A captivating story about heroism.
+37,Parasite 2016,Comedy,"Cate Blanchett, Scarlett Johansson, Meryl Streep, Robert Downey Jr.",Greta Gerwig,1996,3.97,A captivating story about heroism.
+38,The Conjuring 2002,Documentary,"Christian Bale, Meryl Streep, Scarlett Johansson",Martin Scorsese,1991,2.23,A captivating story about love.
+39,Mad Max: Fury Road 2007,"Romance, Comedy","Ryan Gosling, Denzel Washington, Brad Pitt",Bong Joon-ho,2024,2.74,A captivating story about mystery.
+40,Scarface 2001,Drama,"Meryl Streep, Tom Hanks, Leonardo DiCaprio, Brad Pitt",Denis Villeneuve,2010,3.96,A captivating story about heroism.
+41,Joker 2006,"Drama, Sci-Fi, Horror","Cate Blanchett, Brad Pitt",Christopher Nolan,2023,4.39,A captivating story about redemption.
+42,Mad Max: Fury Road 2011,"Sci-Fi, Comedy, Documentary","Christian Bale, Ryan Gosling, Leonardo DiCaprio, Meryl Streep",Christopher McQuarrie,2009,3.94,A captivating story about heroism.
+43,Interstellar 1998,"Thriller, Romance","Brad Pitt, Ryan Gosling",James Cameron,2001,3.71,A captivating story about redemption.
+44,The Matrix 2009,"Horror, Sci-Fi, Documentary","Scarlett Johansson, Brad Pitt, Emma Stone",Taika Waititi,2010,3.56,A captivating story about heroism.
+45,Titanic 2022,"Documentary, Romance","Cate Blanchett, Robert Downey Jr., Leonardo DiCaprio",Ridley Scott,2022,2.62,A captivating story about redemption.
+46,The Matrix 2009,"Drama, Thriller","Scarlett Johansson, Robert Downey Jr.",Christopher Nolan,1992,3.22,A captivating story about love.
+47,Dune 2002,"Drama, Sci-Fi","Cate Blanchett, Brad Pitt, Jennifer Lawrence, Ryan Gosling",Martin Scorsese,1999,3.43,A captivating story about adventure.
+48,Joker 2001,Thriller,"Denzel Washington, Jennifer Lawrence, Tom Hanks, Cate Blanchett",Martin Scorsese,1997,4.65,A captivating story about heroism.
+49,Blade Runner 2049 2010,Documentary,"Emma Stone, Denzel Washington, Brad Pitt",Christopher McQuarrie,2018,4.07,A captivating story about love.
+50,1917 2007,"Documentary, Sci-Fi, Comedy","Jennifer Lawrence, Ryan Gosling, Scarlett Johansson, Meryl Streep",David Fincher,1994,2.39,A captivating story about mystery.
+51,1917 2010,Horror,"Leonardo DiCaprio, Robert Downey Jr., Ryan Gosling, Scarlett Johansson",James Cameron,1999,4.06,A captivating story about love.
+52,Scarface 2011,Thriller,"Jennifer Lawrence, Brad Pitt, Tom Hanks, Scarlett Johansson",James Cameron,2014,3.49,A captivating story about redemption.
+53,The Departed 2020,"Action, Thriller, Horror","Christian Bale, Meryl Streep",James Cameron,2016,3.26,A captivating story about redemption.
+54,Avatar 2017,"Sci-Fi, Documentary, Drama","Tom Hanks, Brad Pitt, Christian Bale",Bong Joon-ho,2015,4.29,A captivating story about love.
+55,Pulp Fiction 1991,"Comedy, Horror","Emma Stone, Cate Blanchett, Tom Hanks",Steven Spielberg,2017,4.62,A captivating story about love.
+56,Goodfellas 2014,"Comedy, Action","Scarlett Johansson, Jennifer Lawrence, Christian Bale",Denis Villeneuve,2014,4.55,A captivating story about mystery.
+57,La La Land 2020,"Horror, Thriller","Cate Blanchett, Denzel Washington",Christopher Nolan,2012,3.13,A captivating story about love.
+58,Mad Max: Fury Road 1991,"Drama, Thriller, Romance","Scarlett Johansson, Tom Hanks",Taika Waititi,1999,3.55,A captivating story about love.
+59,Scarface 2003,Documentary,"Cate Blanchett, Meryl Streep, Christian Bale",Quentin Tarantino,1997,4.07,A captivating story about love.
+60,Goodfellas 2009,"Drama, Horror","Ryan Gosling, Brad Pitt, Cate Blanchett, Scarlett Johansson",Steven Spielberg,2005,4.58,A captivating story about adventure.
+61,Blade Runner 2049 1992,"Horror, Thriller, Romance","Denzel Washington, Brad Pitt, Christian Bale",Steven Spielberg,2022,3.42,A captivating story about mystery.
+62,Pride and Prejudice 1996,Thriller,"Christian Bale, Ryan Gosling, Jennifer Lawrence",Greta Gerwig,1999,3.65,A captivating story about heroism.
+63,Mad Max: Fury Road 2020,Horror,"Brad Pitt, Emma Stone, Meryl Streep",Denis Villeneuve,2005,2.91,A captivating story about adventure.
+64,The Godfather 2014,"Documentary, Drama","Tom Hanks, Jennifer Lawrence, Christian Bale",Quentin Tarantino,2021,2.84,A captivating story about love.
+65,Hereditary 2007,"Horror, Comedy","Tom Hanks, Denzel Washington, Scarlett Johansson, Leonardo DiCaprio",Martin Scorsese,2016,4.45,A captivating story about heroism.
+66,Titanic 2018,"Sci-Fi, Romance, Documentary","Leonardo DiCaprio, Meryl Streep",Martin Scorsese,2015,4.88,A captivating story about love.
+67,Goodfellas 2023,"Romance, Sci-Fi","Brad Pitt, Denzel Washington, Christian Bale",Denis Villeneuve,2019,3.74,A captivating story about mystery.
+68,Blade Runner 2049 2002,"Horror, Drama","Leonardo DiCaprio, Denzel Washington, Robert Downey Jr.",Martin Scorsese,2003,4.6,A captivating story about heroism.
+69,Scream 2008,"Horror, Action","Christian Bale, Robert Downey Jr.",Ridley Scott,1990,4.09,A captivating story about redemption.
+70,Hereditary 1993,Horror,"Meryl Streep, Robert Downey Jr., Jennifer Lawrence, Leonardo DiCaprio",Christopher Nolan,2008,3.28,A captivating story about heroism.
+71,Titanic 1993,"Documentary, Comedy","Jennifer Lawrence, Leonardo DiCaprio, Ryan Gosling",James Cameron,2021,4.09,A captivating story about adventure.
+72,Pulp Fiction 2009,"Action, Drama, Thriller","Scarlett Johansson, Leonardo DiCaprio",Christopher McQuarrie,2016,5.03,A captivating story about redemption.
+73,The Departed 2018,"Sci-Fi, Thriller, Horror","Meryl Streep, Emma Stone, Brad Pitt",Ridley Scott,1993,3.77,A captivating story about redemption.
+74,Pulp Fiction 2006,"Drama, Thriller, Documentary","Leonardo DiCaprio, Robert Downey Jr., Scarlett Johansson, Ryan Gosling",Christopher McQuarrie,1994,5.05,A captivating story about love.
+75,Mad Max: Fury Road 2020,Thriller,"Tom Hanks, Scarlett Johansson, Meryl Streep",Greta Gerwig,2008,1.7,A captivating story about heroism.
+76,The Matrix 2002,Sci-Fi,"Leonardo DiCaprio, Denzel Washington, Scarlett Johansson",Bong Joon-ho,1999,4.46,A captivating story about mystery.
+77,Inception 2000,Drama,"Emma Stone, Cate Blanchett, Meryl Streep",David Fincher,1997,3.87,A captivating story about heroism.
+78,Titanic 2022,"Horror, Romance, Sci-Fi","Jennifer Lawrence, Cate Blanchett, Leonardo DiCaprio, Tom Hanks",James Cameron,2010,3.56,A captivating story about redemption.
+79,Before Sunrise 1991,"Action, Documentary","Meryl Streep, Emma Stone, Tom Hanks, Robert Downey Jr.",David Fincher,2023,3.87,A captivating story about heroism.
+80,Goodfellas 2021,"Comedy, Horror","Jennifer Lawrence, Christian Bale",James Cameron,2011,2.21,A captivating story about mystery.
+81,Forrest Gump 2016,"Drama, Thriller, Documentary","Jennifer Lawrence, Meryl Streep, Brad Pitt, Denzel Washington",Christopher Nolan,2019,3.62,A captivating story about adventure.
+82,Heat 2015,"Horror, Comedy","Tom Hanks, Ryan Gosling, Denzel Washington, Jennifer Lawrence",James Cameron,1993,4.09,A captivating story about love.
+83,Interstellar 1993,"Romance, Horror, Sci-Fi","Meryl Streep, Denzel Washington",Quentin Tarantino,2008,4.98,A captivating story about heroism.
+84,The Dark Knight 2000,"Documentary, Action, Thriller","Denzel Washington, Tom Hanks, Cate Blanchett",James Cameron,1995,3.39,A captivating story about love.
+85,The Matrix 1999,Documentary,"Cate Blanchett, Meryl Streep, Denzel Washington",Greta Gerwig,2007,3.15,A captivating story about heroism.
+86,The Conjuring 1999,"Documentary, Drama","Scarlett Johansson, Emma Stone, Denzel Washington",Greta Gerwig,1998,3.4,A captivating story about adventure.
+87,Avatar 2007,"Thriller, Comedy","Meryl Streep, Cate Blanchett",Taika Waititi,2021,4.53,A captivating story about love.
+88,Parasite 2024,"Documentary, Comedy","Jennifer Lawrence, Christian Bale, Scarlett Johansson",Greta Gerwig,2005,4.06,A captivating story about redemption.
+89,The Matrix 1992,"Sci-Fi, Thriller","Cate Blanchett, Jennifer Lawrence, Brad Pitt",James Cameron,1999,3.38,A captivating story about heroism.
+90,Dune 2011,Comedy,"Jennifer Lawrence, Leonardo DiCaprio",Christopher McQuarrie,2019,4.21,A captivating story about adventure.
+91,Titanic 1994,"Comedy, Sci-Fi, Romance","Meryl Streep, Christian Bale, Emma Stone",Greta Gerwig,2015,3.88,A captivating story about adventure.
+92,A Quiet Place 2024,"Thriller, Comedy","Emma Stone, Leonardo DiCaprio",Martin Scorsese,2008,4.57,A captivating story about love.
+93,The Revenant 2018,"Drama, Sci-Fi, Action","Cate Blanchett, Meryl Streep",Christopher Nolan,1992,3.24,A captivating story about mystery.
+94,Forrest Gump 2013,Horror,"Robert Downey Jr., Scarlett Johansson, Denzel Washington",James Cameron,2001,3.54,A captivating story about love.
+95,Inception 2005,Drama,"Emma Stone, Robert Downey Jr., Scarlett Johansson",David Fincher,2006,3.49,A captivating story about heroism.
+96,Goodfellas 2008,"Action, Thriller","Denzel Washington, Robert Downey Jr., Leonardo DiCaprio, Jennifer Lawrence",Denis Villeneuve,2009,2.63,A captivating story about heroism.
+97,La La Land 2014,"Horror, Sci-Fi, Comedy","Leonardo DiCaprio, Scarlett Johansson, Brad Pitt",Taika Waititi,2012,4.04,A captivating story about redemption.
+98,Get Out 2007,"Horror, Action","Emma Stone, Ryan Gosling",Greta Gerwig,1993,4.01,A captivating story about redemption.
+99,The Godfather 2012,"Documentary, Thriller, Comedy","Ryan Gosling, Scarlett Johansson",Taika Waititi,2006,3.8,A captivating story about love.
+100,Parasite 2009,"Drama, Romance, Thriller","Tom Hanks, Emma Stone, Christian Bale",Greta Gerwig,1998,3.61,A captivating story about adventure.
+101,The Dark Knight 2001,"Romance, Documentary","Robert Downey Jr., Denzel Washington",Denis Villeneuve,2023,2.67,A captivating story about redemption.
+102,1917 2008,"Comedy, Documentary","Christian Bale, Leonardo DiCaprio, Jennifer Lawrence, Ryan Gosling",Quentin Tarantino,2004,3.46,A captivating story about heroism.
+103,Joker 2006,"Romance, Action, Sci-Fi","Leonardo DiCaprio, Jennifer Lawrence, Christian Bale, Meryl Streep",Taika Waititi,2014,3.53,A captivating story about mystery.
+104,Interstellar 1991,Sci-Fi,"Denzel Washington, Christian Bale, Emma Stone, Scarlett Johansson",Bong Joon-ho,1994,3.16,A captivating story about heroism.
+105,The Departed 1998,"Horror, Romance, Sci-Fi","Tom Hanks, Meryl Streep",David Fincher,1997,3.67,A captivating story about adventure.
+106,Forrest Gump 2019,Comedy,"Ryan Gosling, Denzel Washington, Brad Pitt",Taika Waititi,1999,4.12,A captivating story about heroism.
+107,Scarface 2007,"Drama, Thriller, Sci-Fi","Cate Blanchett, Christian Bale",Martin Scorsese,2018,5.31,A captivating story about heroism.
+108,Mad Max: Fury Road 2013,Romance,"Ryan Gosling, Christian Bale, Tom Hanks, Brad Pitt",Ridley Scott,2002,3.94,A captivating story about adventure.
+109,Forrest Gump 1991,"Drama, Romance","Christian Bale, Scarlett Johansson",Quentin Tarantino,2003,4.01,A captivating story about adventure.
+110,Heat 2011,"Sci-Fi, Horror, Drama","Emma Stone, Tom Hanks",Ridley Scott,1999,3.74,A captivating story about love.
+111,Titanic 1991,"Horror, Thriller, Drama","Tom Hanks, Christian Bale",Martin Scorsese,2010,2.26,A captivating story about adventure.
+112,La La Land 1998,Horror,"Brad Pitt, Denzel Washington, Leonardo DiCaprio, Emma Stone",David Fincher,2018,3.78,A captivating story about mystery.
+113,Hereditary 1992,"Drama, Sci-Fi, Horror","Ryan Gosling, Denzel Washington, Meryl Streep, Jennifer Lawrence",Bong Joon-ho,1991,3.85,A captivating story about adventure.
+114,The Notebook 2021,"Thriller, Sci-Fi","Jennifer Lawrence, Leonardo DiCaprio, Ryan Gosling, Christian Bale",Taika Waititi,1999,5.77,A captivating story about adventure.
+115,The Departed 2010,Horror,"Emma Stone, Denzel Washington, Meryl Streep",David Fincher,2022,3.65,A captivating story about redemption.
+116,Scarface 2003,"Drama, Thriller","Jennifer Lawrence, Scarlett Johansson, Brad Pitt",Denis Villeneuve,2019,4.04,A captivating story about heroism.
+117,The Conjuring 2010,"Drama, Comedy","Meryl Streep, Christian Bale, Robert Downey Jr., Jennifer Lawrence",Steven Spielberg,1995,3.77,A captivating story about adventure.
+118,Titanic 2013,Thriller,"Denzel Washington, Tom Hanks",Taika Waititi,2011,2.87,A captivating story about adventure.
+119,1917 1993,"Romance, Thriller","Emma Stone, Meryl Streep, Christian Bale",Steven Spielberg,2022,4.71,A captivating story about love.
+120,A Quiet Place 1996,Documentary,"Denzel Washington, Christian Bale, Leonardo DiCaprio",Ridley Scott,2004,4.4,A captivating story about heroism.
+121,Blade Runner 2049 1991,"Action, Horror, Romance","Meryl Streep, Cate Blanchett",Denis Villeneuve,2012,4.43,A captivating story about adventure.
+122,Avatar 2015,Comedy,"Robert Downey Jr., Ryan Gosling",Christopher Nolan,1995,3.07,A captivating story about redemption.
+123,Avatar 2019,Thriller,"Robert Downey Jr., Christian Bale, Meryl Streep",Greta Gerwig,2010,4.92,A captivating story about redemption.
+124,Mad Max: Fury Road 1993,"Drama, Action, Documentary","Leonardo DiCaprio, Meryl Streep, Jennifer Lawrence, Brad Pitt",David Fincher,2018,2.68,A captivating story about heroism.
+125,Joker 1997,"Sci-Fi, Thriller","Brad Pitt, Leonardo DiCaprio, Meryl Streep",Bong Joon-ho,2021,4.27,A captivating story about redemption.
+126,Joker 1993,"Horror, Action, Drama","Scarlett Johansson, Meryl Streep",Martin Scorsese,1998,5.55,A captivating story about mystery.
+127,Forrest Gump 2021,"Romance, Action","Brad Pitt, Robert Downey Jr., Ryan Gosling, Cate Blanchett",Christopher McQuarrie,2004,3.01,A captivating story about redemption.
+128,1917 2017,"Romance, Action, Sci-Fi","Jennifer Lawrence, Leonardo DiCaprio",Denis Villeneuve,2017,3.35,A captivating story about redemption.
+129,Scarface 2015,"Thriller, Comedy","Christian Bale, Robert Downey Jr.",Taika Waititi,2019,3.88,A captivating story about mystery.
+130,Scream 2005,Thriller,"Emma Stone, Brad Pitt, Denzel Washington",Steven Spielberg,2015,3.4,A captivating story about mystery.
+131,Titanic 1994,"Romance, Drama, Comedy","Ryan Gosling, Leonardo DiCaprio, Denzel Washington, Emma Stone",Martin Scorsese,2012,2.56,A captivating story about mystery.
+132,The Departed 2006,"Comedy, Drama, Action","Robert Downey Jr., Emma Stone",Quentin Tarantino,1994,3.85,A captivating story about love.
+133,La La Land 2018,"Documentary, Sci-Fi, Horror","Emma Stone, Ryan Gosling, Cate Blanchett, Christian Bale",Bong Joon-ho,2010,2.95,A captivating story about love.
+134,Interstellar 2009,"Drama, Sci-Fi","Emma Stone, Tom Hanks, Christian Bale",Christopher McQuarrie,1994,4.18,A captivating story about mystery.
+135,Heat 2013,"Documentary, Action","Leonardo DiCaprio, Ryan Gosling, Cate Blanchett",Taika Waititi,2022,3.06,A captivating story about heroism.
+136,Get Out 2002,"Action, Sci-Fi","Emma Stone, Jennifer Lawrence, Denzel Washington",Quentin Tarantino,1993,5.04,A captivating story about heroism.
+137,Goodfellas 2022,Romance,"Robert Downey Jr., Tom Hanks, Scarlett Johansson, Jennifer Lawrence",David Fincher,2023,3.17,A captivating story about redemption.
+138,A Quiet Place 2014,"Comedy, Documentary, Thriller","Christian Bale, Ryan Gosling, Emma Stone",Christopher Nolan,2011,3.54,A captivating story about adventure.
+139,The Dark Knight 2008,"Drama, Horror","Cate Blanchett, Ryan Gosling, Emma Stone",Quentin Tarantino,2011,4.45,A captivating story about adventure.
+140,Mad Max: Fury Road 1998,"Comedy, Documentary, Thriller","Cate Blanchett, Leonardo DiCaprio, Meryl Streep, Denzel Washington",James Cameron,2011,2.82,A captivating story about love.
+141,1917 2022,"Drama, Romance, Thriller","Tom Hanks, Christian Bale, Meryl Streep",Quentin Tarantino,2003,3.98,A captivating story about mystery.
+142,The Notebook 1999,"Sci-Fi, Drama","Meryl Streep, Leonardo DiCaprio",Christopher McQuarrie,2024,4.85,A captivating story about redemption.
+143,Joker 2014,Romance,"Robert Downey Jr., Cate Blanchett",Greta Gerwig,2000,2.51,A captivating story about heroism.
+144,1917 2005,Thriller,"Emma Stone, Meryl Streep, Jennifer Lawrence",Martin Scorsese,2024,3.95,A captivating story about love.
+145,Scream 2013,"Documentary, Thriller","Emma Stone, Jennifer Lawrence, Ryan Gosling, Meryl Streep",James Cameron,2022,4.01,A captivating story about redemption.
+146,Before Sunrise 1998,"Comedy, Thriller","Tom Hanks, Ryan Gosling, Jennifer Lawrence",Denis Villeneuve,1996,4.43,A captivating story about redemption.
+147,The Godfather 2000,Horror,"Jennifer Lawrence, Denzel Washington, Robert Downey Jr.",James Cameron,1995,2.81,A captivating story about love.
+148,Dune 1993,"Romance, Action","Denzel Washington, Christian Bale, Scarlett Johansson",James Cameron,1995,2.74,A captivating story about mystery.
+149,Goodfellas 1996,Action,"Ryan Gosling, Christian Bale, Robert Downey Jr., Emma Stone",Christopher Nolan,2008,4.22,A captivating story about heroism.
+150,The Matrix 2018,"Comedy, Thriller, Romance","Tom Hanks, Leonardo DiCaprio, Cate Blanchett, Meryl Streep",Martin Scorsese,1999,4.04,A captivating story about redemption.
+151,Blade Runner 2049 2009,"Thriller, Action, Comedy","Tom Hanks, Scarlett Johansson",James Cameron,2019,4.0,A captivating story about adventure.
+152,Titanic 1991,Documentary,"Denzel Washington, Emma Stone, Scarlett Johansson, Robert Downey Jr.",Ridley Scott,2017,4.08,A captivating story about adventure.
+153,Pulp Fiction 2001,"Romance, Drama, Horror","Ryan Gosling, Leonardo DiCaprio, Denzel Washington, Christian Bale",Steven Spielberg,2023,3.26,A captivating story about redemption.
+154,Joker 2014,"Action, Sci-Fi, Thriller","Meryl Streep, Tom Hanks, Christian Bale",Steven Spielberg,2012,3.99,A captivating story about love.
+155,Parasite 1998,"Drama, Thriller, Horror","Christian Bale, Denzel Washington",Denis Villeneuve,2001,4.03,A captivating story about heroism.
+156,Scream 1994,"Documentary, Romance, Drama","Jennifer Lawrence, Tom Hanks, Meryl Streep, Scarlett Johansson",Christopher Nolan,2002,3.23,A captivating story about adventure.
+157,The Conjuring 2024,"Horror, Documentary","Meryl Streep, Tom Hanks, Scarlett Johansson",Ridley Scott,2012,5.29,A captivating story about adventure.
+158,Hereditary 2017,"Romance, Comedy, Action","Cate Blanchett, Jennifer Lawrence, Brad Pitt",Denis Villeneuve,2001,4.18,A captivating story about heroism.
+159,Blade Runner 2049 1995,"Documentary, Comedy, Horror","Brad Pitt, Leonardo DiCaprio, Cate Blanchett, Robert Downey Jr.",Christopher McQuarrie,2008,2.85,A captivating story about mystery.
+160,The Dark Knight 2008,Drama,"Jennifer Lawrence, Emma Stone, Brad Pitt",Quentin Tarantino,2018,4.33,A captivating story about mystery.
+161,Inception 2017,"Action, Romance","Ryan Gosling, Tom Hanks, Leonardo DiCaprio",Bong Joon-ho,2015,3.02,A captivating story about mystery.
+162,Heat 1992,"Comedy, Action, Drama","Leonardo DiCaprio, Scarlett Johansson",Bong Joon-ho,2013,4.43,A captivating story about mystery.
+163,Forrest Gump 2018,"Action, Horror","Christian Bale, Jennifer Lawrence, Leonardo DiCaprio",Taika Waititi,1998,4.73,A captivating story about redemption.
+164,Get Out 2005,"Thriller, Comedy","Tom Hanks, Robert Downey Jr.",David Fincher,2023,3.14,A captivating story about heroism.
+165,Pulp Fiction 2003,"Drama, Comedy, Thriller","Meryl Streep, Jennifer Lawrence, Scarlett Johansson, Leonardo DiCaprio",Quentin Tarantino,1994,4.57,A captivating story about heroism.
+166,The Departed 2010,Documentary,"Christian Bale, Leonardo DiCaprio, Denzel Washington, Emma Stone",Ridley Scott,2009,4.13,A captivating story about love.
+167,Parasite 2004,"Comedy, Thriller, Documentary","Scarlett Johansson, Robert Downey Jr.",Martin Scorsese,2021,4.46,A captivating story about adventure.
+168,Before Sunrise 1998,"Romance, Sci-Fi","Leonardo DiCaprio, Cate Blanchett, Meryl Streep, Brad Pitt",Greta Gerwig,2020,5.32,A captivating story about redemption.
+169,Scream 1994,"Thriller, Documentary","Christian Bale, Ryan Gosling",Steven Spielberg,2018,3.6,A captivating story about heroism.
+170,Pulp Fiction 1998,"Romance, Drama, Horror","Denzel Washington, Tom Hanks, Leonardo DiCaprio",Christopher McQuarrie,1999,3.2,A captivating story about mystery.
+171,The Matrix 2004,Comedy,"Denzel Washington, Meryl Streep, Leonardo DiCaprio",Ridley Scott,2002,3.09,A captivating story about redemption.
+172,Parasite 2024,"Comedy, Romance","Denzel Washington, Ryan Gosling",Quentin Tarantino,1999,3.15,A captivating story about love.
+173,The Revenant 1991,"Romance, Thriller, Horror","Tom Hanks, Ryan Gosling",Taika Waititi,2006,3.74,A captivating story about love.
+174,Inception 2021,"Thriller, Horror, Romance","Denzel Washington, Meryl Streep, Ryan Gosling, Jennifer Lawrence",Martin Scorsese,2015,4.07,A captivating story about mystery.
+175,Inception 2000,"Drama, Romance","Brad Pitt, Jennifer Lawrence, Ryan Gosling",Martin Scorsese,2011,4.02,A captivating story about redemption.
+176,Goodfellas 2012,Romance,"Robert Downey Jr., Christian Bale, Denzel Washington",Christopher McQuarrie,1996,4.46,A captivating story about mystery.
+177,The Dark Knight 2007,Documentary,"Scarlett Johansson, Robert Downey Jr., Leonardo DiCaprio",Christopher Nolan,2008,3.81,A captivating story about heroism.
+178,The Dark Knight 2010,"Thriller, Drama, Documentary","Robert Downey Jr., Jennifer Lawrence",Christopher McQuarrie,2019,4.96,A captivating story about heroism.
+179,Interstellar 2015,"Documentary, Action","Jennifer Lawrence, Scarlett Johansson, Ryan Gosling, Christian Bale",Christopher Nolan,1993,3.59,A captivating story about mystery.
+180,Avatar 1990,"Documentary, Comedy","Brad Pitt, Robert Downey Jr.",Ridley Scott,2013,5.98,A captivating story about heroism.
+181,Titanic 2002,"Action, Sci-Fi","Denzel Washington, Meryl Streep, Leonardo DiCaprio",James Cameron,2022,4.3,A captivating story about heroism.
+182,Inception 1998,"Horror, Thriller, Documentary","Brad Pitt, Christian Bale",Denis Villeneuve,2013,3.11,A captivating story about love.
+183,Interstellar 1992,Thriller,"Tom Hanks, Robert Downey Jr.",Greta Gerwig,2011,2.94,A captivating story about heroism.
+184,The Conjuring 1998,"Documentary, Drama, Horror","Emma Stone, Christian Bale, Robert Downey Jr.",James Cameron,2009,4.19,A captivating story about redemption.
+185,Pulp Fiction 2009,"Documentary, Romance","Tom Hanks, Christian Bale, Ryan Gosling",Bong Joon-ho,1997,3.62,A captivating story about heroism.
+186,Scarface 2020,"Horror, Thriller, Romance","Ryan Gosling, Emma Stone, Cate Blanchett",Martin Scorsese,1993,4.37,A captivating story about redemption.
+187,The Departed 1999,"Comedy, Horror","Scarlett Johansson, Tom Hanks, Emma Stone, Leonardo DiCaprio",Martin Scorsese,1991,4.18,A captivating story about heroism.
+188,Interstellar 2003,"Thriller, Drama","Denzel Washington, Emma Stone, Jennifer Lawrence",Greta Gerwig,1993,3.74,A captivating story about love.
+189,Avatar 2023,"Sci-Fi, Horror, Comedy","Christian Bale, Robert Downey Jr., Jennifer Lawrence",Christopher McQuarrie,2011,3.12,A captivating story about redemption.
+190,Get Out 2002,"Horror, Documentary","Meryl Streep, Denzel Washington",Ridley Scott,2004,2.59,A captivating story about mystery.
+191,The Notebook 2010,"Sci-Fi, Romance","Christian Bale, Denzel Washington, Meryl Streep",Ridley Scott,1997,3.44,A captivating story about redemption.
+192,The Departed 2008,"Thriller, Sci-Fi, Comedy","Meryl Streep, Leonardo DiCaprio",Denis Villeneuve,2018,4.49,A captivating story about mystery.
+193,Mad Max: Fury Road 2007,"Documentary, Drama, Thriller","Cate Blanchett, Meryl Streep, Robert Downey Jr., Leonardo DiCaprio",Taika Waititi,2005,3.97,A captivating story about love.
+194,Heat 1993,Sci-Fi,"Brad Pitt, Christian Bale",Greta Gerwig,2020,2.8,A captivating story about adventure.
+195,Mad Max: Fury Road 2016,"Comedy, Action, Horror","Jennifer Lawrence, Cate Blanchett, Scarlett Johansson, Meryl Streep",Denis Villeneuve,2008,3.94,A captivating story about adventure.
+196,Forrest Gump 1992,Sci-Fi,"Brad Pitt, Robert Downey Jr.",Christopher Nolan,2015,4.11,A captivating story about heroism.
+197,Titanic 1990,Horror,"Emma Stone, Cate Blanchett, Leonardo DiCaprio",Denis Villeneuve,2008,3.09,A captivating story about heroism.
+198,The Departed 2007,"Documentary, Drama, Horror","Leonardo DiCaprio, Christian Bale",Quentin Tarantino,2019,3.92,A captivating story about mystery.
+199,Get Out 2008,"Comedy, Action, Romance","Ryan Gosling, Scarlett Johansson, Robert Downey Jr., Brad Pitt",James Cameron,2022,3.85,A captivating story about mystery.
+200,Forrest Gump 2001,Thriller,"Jennifer Lawrence, Christian Bale",Martin Scorsese,1990,2.89,A captivating story about mystery.
+201,Blade Runner 2049 2011,"Sci-Fi, Documentary","Emma Stone, Cate Blanchett, Tom Hanks",Ridley Scott,2013,4.09,A captivating story about love.
+202,Goodfellas 2009,Drama,"Brad Pitt, Ryan Gosling",Christopher McQuarrie,2009,4.25,A captivating story about adventure.
+203,Hereditary 2004,"Horror, Comedy, Documentary","Jennifer Lawrence, Robert Downey Jr.",David Fincher,2013,4.67,A captivating story about heroism.
+204,1917 2005,"Documentary, Thriller, Horror","Emma Stone, Leonardo DiCaprio, Denzel Washington, Jennifer Lawrence",Christopher McQuarrie,2013,4.64,A captivating story about adventure.
+205,Forrest Gump 2002,"Drama, Action, Horror","Denzel Washington, Robert Downey Jr., Ryan Gosling, Christian Bale",Christopher McQuarrie,2018,2.7,A captivating story about adventure.
+206,The Notebook 1995,"Sci-Fi, Romance, Horror","Jennifer Lawrence, Tom Hanks, Cate Blanchett, Robert Downey Jr.",Christopher McQuarrie,2016,3.05,A captivating story about heroism.
+207,Get Out 1991,"Action, Horror, Sci-Fi","Meryl Streep, Tom Hanks, Scarlett Johansson",Taika Waititi,1994,4.21,A captivating story about adventure.
+208,The Dark Knight 2024,"Romance, Documentary","Leonardo DiCaprio, Jennifer Lawrence",Christopher Nolan,2008,4.21,A captivating story about heroism.
+209,Parasite 2013,Comedy,"Jennifer Lawrence, Brad Pitt, Ryan Gosling",Steven Spielberg,2024,4.21,A captivating story about love.
+210,Parasite 2015,"Romance, Action, Drama","Robert Downey Jr., Scarlett Johansson, Tom Hanks, Emma Stone",Ridley Scott,2019,6.88,A captivating story about redemption.
+211,The Godfather 2005,"Thriller, Documentary","Christian Bale, Robert Downey Jr., Meryl Streep",Martin Scorsese,1997,4.26,A captivating story about adventure.
+212,Pulp Fiction 2003,"Thriller, Horror, Action","Leonardo DiCaprio, Emma Stone",Christopher Nolan,2018,4.71,A captivating story about redemption.
+213,Get Out 2015,"Action, Drama, Romance","Scarlett Johansson, Denzel Washington, Cate Blanchett",Christopher Nolan,1998,4.56,A captivating story about redemption.
+214,A Quiet Place 2010,"Sci-Fi, Thriller","Emma Stone, Ryan Gosling, Christian Bale, Scarlett Johansson",Ridley Scott,1999,4.32,A captivating story about redemption.
+215,Forrest Gump 2007,Thriller,"Denzel Washington, Emma Stone",Greta Gerwig,2001,3.55,A captivating story about heroism.
+216,The Matrix 2023,"Documentary, Action, Comedy","Cate Blanchett, Brad Pitt, Ryan Gosling",Quentin Tarantino,2009,4.41,A captivating story about heroism.
+217,Pulp Fiction 2004,Documentary,"Cate Blanchett, Robert Downey Jr., Jennifer Lawrence",Christopher Nolan,2016,3.18,A captivating story about heroism.
+218,Pride and Prejudice 2003,"Comedy, Sci-Fi, Drama","Ryan Gosling, Leonardo DiCaprio, Jennifer Lawrence",Denis Villeneuve,1995,3.61,A captivating story about redemption.
+219,Goodfellas 1992,"Sci-Fi, Action, Comedy","Scarlett Johansson, Emma Stone",Greta Gerwig,2003,3.41,A captivating story about heroism.
+220,Parasite 1990,Romance,"Scarlett Johansson, Leonardo DiCaprio",Greta Gerwig,2020,3.87,A captivating story about love.
+221,The Godfather 2010,"Sci-Fi, Documentary, Drama","Brad Pitt, Jennifer Lawrence, Denzel Washington",Bong Joon-ho,2012,5.65,A captivating story about mystery.
+222,The Departed 2019,"Romance, Horror","Cate Blanchett, Jennifer Lawrence",Denis Villeneuve,2003,2.31,A captivating story about mystery.
+223,Pulp Fiction 2004,"Thriller, Action","Robert Downey Jr., Tom Hanks, Meryl Streep, Denzel Washington",Taika Waititi,2016,4.35,A captivating story about mystery.
+224,Forrest Gump 2004,Sci-Fi,"Emma Stone, Scarlett Johansson, Jennifer Lawrence",Christopher McQuarrie,2011,2.51,A captivating story about mystery.
+225,Titanic 2012,"Documentary, Sci-Fi","Robert Downey Jr., Denzel Washington",David Fincher,2001,3.42,A captivating story about redemption.
+226,Hereditary 1993,"Action, Horror, Documentary","Brad Pitt, Robert Downey Jr.",Bong Joon-ho,2004,4.67,A captivating story about adventure.
+227,Forrest Gump 2019,"Comedy, Action, Drama","Tom Hanks, Emma Stone, Ryan Gosling",David Fincher,2021,3.85,A captivating story about adventure.
+228,The Revenant 1991,Thriller,"Cate Blanchett, Meryl Streep, Denzel Washington, Ryan Gosling",Christopher Nolan,2022,2.94,A captivating story about heroism.
+229,Titanic 2023,Drama,"Scarlett Johansson, Cate Blanchett",Taika Waititi,2023,3.23,A captivating story about mystery.
+230,Hereditary 1995,"Horror, Thriller","Brad Pitt, Jennifer Lawrence, Emma Stone",Martin Scorsese,2004,4.34,A captivating story about mystery.
+231,Interstellar 1995,"Drama, Romance, Thriller","Brad Pitt, Cate Blanchett, Denzel Washington",David Fincher,1993,3.22,A captivating story about adventure.
+232,Before Sunrise 2011,"Comedy, Action, Sci-Fi","Leonardo DiCaprio, Denzel Washington, Tom Hanks, Scarlett Johansson",Martin Scorsese,2020,3.97,A captivating story about mystery.
+233,The Conjuring 2024,Drama,"Ryan Gosling, Tom Hanks, Robert Downey Jr., Christian Bale",Christopher Nolan,2003,3.84,A captivating story about redemption.
+234,Scream 2009,Thriller,"Emma Stone, Scarlett Johansson",Taika Waititi,2014,3.28,A captivating story about redemption.
+235,La La Land 1995,"Thriller, Documentary","Cate Blanchett, Christian Bale, Tom Hanks, Leonardo DiCaprio",James Cameron,2004,5.52,A captivating story about adventure.
+236,Dune 1991,"Thriller, Documentary","Meryl Streep, Jennifer Lawrence, Ryan Gosling, Scarlett Johansson",Denis Villeneuve,2014,4.31,A captivating story about heroism.
+237,Scarface 2008,Thriller,"Cate Blanchett, Leonardo DiCaprio",Steven Spielberg,2007,2.18,A captivating story about love.
+238,Titanic 2010,"Comedy, Romance","Leonardo DiCaprio, Cate Blanchett, Tom Hanks",Ridley Scott,2018,3.95,A captivating story about mystery.
+239,The Departed 2001,"Drama, Documentary","Jennifer Lawrence, Denzel Washington, Ryan Gosling",Christopher McQuarrie,2016,3.27,A captivating story about adventure.
+240,Interstellar 1995,Drama,"Emma Stone, Christian Bale, Brad Pitt, Tom Hanks",Ridley Scott,2016,4.48,A captivating story about heroism.
+241,Get Out 2023,Sci-Fi,"Ryan Gosling, Brad Pitt",Quentin Tarantino,1998,3.17,A captivating story about mystery.
+242,The Departed 1994,"Horror, Sci-Fi","Brad Pitt, Meryl Streep",James Cameron,2009,3.71,A captivating story about heroism.
+243,The Conjuring 2005,Romance,"Ryan Gosling, Jennifer Lawrence, Emma Stone, Scarlett Johansson",David Fincher,1996,4.2,A captivating story about love.
+244,Parasite 2014,"Action, Sci-Fi","Jennifer Lawrence, Christian Bale, Brad Pitt",Bong Joon-ho,1998,4.49,A captivating story about mystery.
+245,Pride and Prejudice 2001,"Sci-Fi, Documentary","Christian Bale, Meryl Streep, Jennifer Lawrence",Taika Waititi,2005,2.84,A captivating story about mystery.
+246,The Revenant 2013,"Horror, Thriller","Emma Stone, Scarlett Johansson",Taika Waititi,2024,3.53,A captivating story about love.
+247,Dune 2018,"Action, Romance, Sci-Fi","Cate Blanchett, Leonardo DiCaprio, Brad Pitt",Bong Joon-ho,2021,3.42,A captivating story about love.
+248,Forrest Gump 2017,"Horror, Drama, Comedy","Leonardo DiCaprio, Jennifer Lawrence, Emma Stone",David Fincher,2015,3.28,A captivating story about redemption.
+249,Titanic 2024,"Thriller, Horror, Action","Ryan Gosling, Leonardo DiCaprio, Cate Blanchett, Scarlett Johansson",Bong Joon-ho,2012,5.21,A captivating story about love.
+250,A Quiet Place 2011,"Action, Horror, Romance","Leonardo DiCaprio, Tom Hanks, Cate Blanchett",Ridley Scott,2004,4.12,A captivating story about redemption.
+251,Parasite 2019,"Sci-Fi, Documentary, Comedy","Emma Stone, Denzel Washington, Robert Downey Jr., Christian Bale",Christopher Nolan,2020,2.79,A captivating story about adventure.
+252,Heat 1999,"Thriller, Action","Meryl Streep, Christian Bale, Jennifer Lawrence",Martin Scorsese,2023,4.53,A captivating story about heroism.
+253,Heat 2018,"Documentary, Action","Leonardo DiCaprio, Meryl Streep, Tom Hanks",Greta Gerwig,1997,5.5,A captivating story about adventure.
+254,Scream 2005,"Drama, Romance","Robert Downey Jr., Denzel Washington, Cate Blanchett, Christian Bale",Christopher McQuarrie,2017,4.63,A captivating story about heroism.
+255,Titanic 2001,Thriller,"Ryan Gosling, Brad Pitt, Cate Blanchett, Tom Hanks",Greta Gerwig,2002,2.58,A captivating story about heroism.
+256,Avatar 2003,"Thriller, Sci-Fi, Action","Cate Blanchett, Leonardo DiCaprio, Emma Stone",Steven Spielberg,2024,3.41,A captivating story about love.
+257,Scream 1997,"Romance, Drama","Ryan Gosling, Jennifer Lawrence, Denzel Washington",Bong Joon-ho,2010,4.81,A captivating story about redemption.
+258,Goodfellas 2012,"Thriller, Horror","Jennifer Lawrence, Emma Stone, Robert Downey Jr.",Bong Joon-ho,2009,3.23,A captivating story about redemption.
+259,The Notebook 1997,"Drama, Romance, Documentary","Meryl Streep, Leonardo DiCaprio",Quentin Tarantino,2013,4.16,A captivating story about love.
+260,Pride and Prejudice 2014,"Thriller, Sci-Fi, Horror","Robert Downey Jr., Jennifer Lawrence, Denzel Washington",Greta Gerwig,2001,4.42,A captivating story about redemption.
+261,The Godfather 1998,Documentary,"Christian Bale, Jennifer Lawrence",Taika Waititi,1993,3.06,A captivating story about mystery.
+262,A Quiet Place 2002,Documentary,"Denzel Washington, Cate Blanchett, Jennifer Lawrence",James Cameron,2021,3.75,A captivating story about heroism.
+263,Before Sunrise 1991,"Documentary, Sci-Fi, Drama","Meryl Streep, Tom Hanks",Ridley Scott,2004,1.21,A captivating story about redemption.
+264,Scream 2021,"Comedy, Thriller","Denzel Washington, Leonardo DiCaprio, Emma Stone, Ryan Gosling",Ridley Scott,2024,2.98,A captivating story about mystery.
+265,Inception 2024,"Action, Thriller, Romance","Brad Pitt, Leonardo DiCaprio",Greta Gerwig,2005,3.6,A captivating story about mystery.
+266,The Departed 2012,Documentary,"Jennifer Lawrence, Leonardo DiCaprio",Martin Scorsese,2003,2.8,A captivating story about redemption.
+267,Scream 2000,"Romance, Thriller, Documentary","Robert Downey Jr., Scarlett Johansson, Ryan Gosling, Tom Hanks",Taika Waititi,2012,5.11,A captivating story about redemption.
+268,The Departed 2008,"Comedy, Documentary","Meryl Streep, Denzel Washington, Leonardo DiCaprio, Robert Downey Jr.",James Cameron,1993,2.66,A captivating story about mystery.
+269,Get Out 1999,"Comedy, Romance, Drama","Christian Bale, Scarlett Johansson, Brad Pitt, Jennifer Lawrence",Quentin Tarantino,2007,3.45,A captivating story about heroism.
+270,The Dark Knight 2015,"Documentary, Action","Cate Blanchett, Meryl Streep, Christian Bale, Jennifer Lawrence",David Fincher,2010,3.9,A captivating story about redemption.
+271,A Quiet Place 2012,Drama,"Denzel Washington, Brad Pitt",Martin Scorsese,2017,4.95,A captivating story about love.
+272,The Notebook 2011,"Horror, Comedy","Emma Stone, Robert Downey Jr., Cate Blanchett, Jennifer Lawrence",Denis Villeneuve,1993,2.65,A captivating story about adventure.
+273,Hereditary 1997,Documentary,"Jennifer Lawrence, Cate Blanchett",Christopher Nolan,2017,4.73,A captivating story about love.
+274,The Revenant 2007,"Comedy, Romance, Documentary","Ryan Gosling, Christian Bale",Ridley Scott,1995,3.81,A captivating story about mystery.
+275,The Revenant 2004,"Comedy, Action, Sci-Fi","Ryan Gosling, Leonardo DiCaprio, Cate Blanchett",Christopher Nolan,2003,3.01,A captivating story about heroism.
+276,Pride and Prejudice 2023,Comedy,"Jennifer Lawrence, Tom Hanks, Ryan Gosling, Christian Bale",Steven Spielberg,2017,4.17,A captivating story about love.
+277,Interstellar 1995,"Drama, Documentary","Leonardo DiCaprio, Cate Blanchett, Christian Bale, Emma Stone",Ridley Scott,1998,3.96,A captivating story about heroism.
+278,Parasite 2023,Comedy,"Tom Hanks, Emma Stone, Robert Downey Jr., Jennifer Lawrence",Denis Villeneuve,2003,3.32,A captivating story about love.
+279,The Revenant 1995,"Documentary, Thriller","Robert Downey Jr., Leonardo DiCaprio",Taika Waititi,2014,3.86,A captivating story about mystery.
+280,La La Land 2005,"Romance, Thriller","Ryan Gosling, Leonardo DiCaprio, Scarlett Johansson",Christopher McQuarrie,2008,3.49,A captivating story about adventure.
+281,Mad Max: Fury Road 2002,"Horror, Drama, Documentary","Brad Pitt, Meryl Streep, Tom Hanks, Scarlett Johansson",David Fincher,2014,3.89,A captivating story about adventure.
+282,The Revenant 2023,Documentary,"Christian Bale, Cate Blanchett",Quentin Tarantino,2014,4.33,A captivating story about redemption.
+283,Goodfellas 2020,"Romance, Horror","Tom Hanks, Emma Stone",Steven Spielberg,1990,5.07,A captivating story about mystery.
+284,Inception 2015,Action,"Meryl Streep, Ryan Gosling, Denzel Washington, Brad Pitt",James Cameron,2015,2.81,A captivating story about adventure.
+285,The Conjuring 1995,"Comedy, Documentary, Action","Scarlett Johansson, Robert Downey Jr., Denzel Washington, Christian Bale",James Cameron,1994,5.51,A captivating story about mystery.
+286,The Departed 2005,"Thriller, Romance, Drama","Brad Pitt, Leonardo DiCaprio",David Fincher,1993,2.24,A captivating story about mystery.
+287,The Notebook 1990,"Comedy, Action, Thriller","Jennifer Lawrence, Christian Bale",Christopher McQuarrie,2023,3.68,A captivating story about mystery.
+288,Avatar 2007,Romance,"Leonardo DiCaprio, Tom Hanks, Christian Bale, Brad Pitt",Ridley Scott,2023,4.27,A captivating story about adventure.
+289,Hereditary 2022,"Drama, Sci-Fi","Tom Hanks, Jennifer Lawrence, Emma Stone",Quentin Tarantino,2013,4.02,A captivating story about love.
+290,Heat 2004,"Drama, Horror","Denzel Washington, Tom Hanks, Ryan Gosling, Emma Stone",Martin Scorsese,1992,3.3,A captivating story about heroism.
+291,Blade Runner 2049 1992,"Thriller, Drama","Cate Blanchett, Ryan Gosling, Brad Pitt, Scarlett Johansson",Denis Villeneuve,2005,3.63,A captivating story about heroism.
+292,Get Out 2013,"Romance, Comedy, Action","Denzel Washington, Ryan Gosling",Christopher Nolan,2001,3.41,A captivating story about love.
+293,Goodfellas 2008,"Action, Sci-Fi, Documentary","Christian Bale, Leonardo DiCaprio, Denzel Washington",David Fincher,1990,3.33,A captivating story about mystery.
+294,Forrest Gump 2009,Horror,"Emma Stone, Scarlett Johansson, Jennifer Lawrence, Christian Bale",Taika Waititi,2021,4.48,A captivating story about love.
+295,The Departed 1991,"Sci-Fi, Drama, Action","Denzel Washington, Christian Bale",Bong Joon-ho,1990,4.09,A captivating story about mystery.
+296,Joker 1996,Thriller,"Denzel Washington, Scarlett Johansson",James Cameron,2021,3.25,A captivating story about adventure.
+297,The Dark Knight 1992,Horror,"Denzel Washington, Brad Pitt",Greta Gerwig,2013,4.52,A captivating story about heroism.
+298,Forrest Gump 1998,"Drama, Horror, Action","Brad Pitt, Leonardo DiCaprio, Emma Stone, Tom Hanks",James Cameron,1998,4.05,A captivating story about love.
+299,Titanic 2015,"Horror, Thriller","Cate Blanchett, Christian Bale, Ryan Gosling, Jennifer Lawrence",Ridley Scott,2004,4.45,A captivating story about adventure.
+300,Heat 1996,Comedy,"Leonardo DiCaprio, Robert Downey Jr.",David Fincher,2019,4.3,A captivating story about mystery.
+301,Pulp Fiction 2003,"Drama, Horror","Meryl Streep, Jennifer Lawrence, Cate Blanchett",Steven Spielberg,1995,3.14,A captivating story about love.
+302,Mad Max: Fury Road 2003,"Horror, Thriller, Romance","Robert Downey Jr., Leonardo DiCaprio, Scarlett Johansson",Denis Villeneuve,2015,3.35,A captivating story about redemption.
+303,Goodfellas 2001,Horror,"Brad Pitt, Jennifer Lawrence",Christopher McQuarrie,2005,4.4,A captivating story about adventure.
+304,La La Land 1997,"Drama, Thriller","Tom Hanks, Scarlett Johansson",Quentin Tarantino,2002,4.29,A captivating story about heroism.
+305,The Godfather 1994,"Drama, Horror","Leonardo DiCaprio, Scarlett Johansson",Bong Joon-ho,2018,3.78,A captivating story about love.
+306,The Dark Knight 1992,Romance,"Tom Hanks, Robert Downey Jr., Emma Stone",James Cameron,2015,3.89,A captivating story about heroism.
+307,Hereditary 2001,Thriller,"Scarlett Johansson, Robert Downey Jr., Meryl Streep",Ridley Scott,2018,4.82,A captivating story about love.
+308,Interstellar 2021,Sci-Fi,"Denzel Washington, Jennifer Lawrence, Tom Hanks",Steven Spielberg,2007,3.33,A captivating story about heroism.
+309,Before Sunrise 2023,Thriller,"Ryan Gosling, Denzel Washington",Christopher Nolan,2014,4.24,A captivating story about mystery.
+310,Avatar 2022,"Documentary, Comedy","Brad Pitt, Meryl Streep, Robert Downey Jr.",Christopher Nolan,2010,3.64,A captivating story about redemption.
+311,The Conjuring 1993,Action,"Denzel Washington, Christian Bale, Emma Stone",Martin Scorsese,2000,3.63,A captivating story about adventure.
+312,Interstellar 2024,Sci-Fi,"Tom Hanks, Scarlett Johansson, Emma Stone, Brad Pitt",Denis Villeneuve,2001,4.68,A captivating story about love.
+313,Forrest Gump 1991,Romance,"Cate Blanchett, Christian Bale, Emma Stone, Robert Downey Jr.",Taika Waititi,2002,4.46,A captivating story about heroism.
+314,Titanic 1995,"Horror, Drama, Sci-Fi","Scarlett Johansson, Emma Stone",Martin Scorsese,1991,4.45,A captivating story about redemption.
+315,Goodfellas 1998,"Action, Comedy","Cate Blanchett, Robert Downey Jr., Christian Bale",Christopher Nolan,1991,4.84,A captivating story about love.
+316,Heat 2013,"Comedy, Thriller, Action","Christian Bale, Ryan Gosling",James Cameron,1996,3.82,A captivating story about mystery.
+317,Mad Max: Fury Road 2017,"Romance, Drama","Jennifer Lawrence, Ryan Gosling, Christian Bale, Robert Downey Jr.",Greta Gerwig,2012,4.35,A captivating story about love.
+318,Inception 1998,"Comedy, Sci-Fi, Documentary","Cate Blanchett, Tom Hanks",Greta Gerwig,2015,3.55,A captivating story about redemption.
+319,The Godfather 2004,Comedy,"Emma Stone, Leonardo DiCaprio, Jennifer Lawrence, Robert Downey Jr.",Denis Villeneuve,1994,4.06,A captivating story about love.
+320,The Matrix 2011,"Romance, Drama","Tom Hanks, Meryl Streep, Scarlett Johansson",Martin Scorsese,1994,3.7,A captivating story about mystery.
+321,Inception 1993,"Drama, Romance","Jennifer Lawrence, Brad Pitt, Robert Downey Jr.",James Cameron,2021,3.88,A captivating story about heroism.
+322,Parasite 2004,"Thriller, Action","Jennifer Lawrence, Leonardo DiCaprio",Christopher Nolan,2008,4.28,A captivating story about adventure.
+323,Get Out 2011,"Horror, Action","Brad Pitt, Robert Downey Jr.",Greta Gerwig,1994,3.15,A captivating story about redemption.
+324,Joker 1991,Romance,"Ryan Gosling, Robert Downey Jr., Emma Stone",James Cameron,2000,5.47,A captivating story about adventure.
+325,The Matrix 2002,Romance,"Cate Blanchett, Denzel Washington, Ryan Gosling",Ridley Scott,2008,3.0,A captivating story about mystery.
+326,The Notebook 2015,Drama,"Denzel Washington, Jennifer Lawrence, Robert Downey Jr., Tom Hanks",Denis Villeneuve,1990,2.83,A captivating story about heroism.
+327,Mad Max: Fury Road 2002,Horror,"Tom Hanks, Scarlett Johansson",Quentin Tarantino,2008,4.73,A captivating story about adventure.
+328,The Conjuring 2020,"Drama, Comedy","Ryan Gosling, Meryl Streep, Leonardo DiCaprio",Bong Joon-ho,2024,4.43,A captivating story about heroism.
+329,The Matrix 2013,Romance,"Jennifer Lawrence, Tom Hanks",Ridley Scott,2018,4.3,A captivating story about heroism.
+330,The Dark Knight 1993,"Sci-Fi, Thriller","Cate Blanchett, Ryan Gosling",Steven Spielberg,1995,4.3,A captivating story about mystery.
+331,Titanic 1993,"Thriller, Documentary, Horror","Denzel Washington, Brad Pitt, Cate Blanchett",Bong Joon-ho,2020,3.79,A captivating story about redemption.
+332,Pulp Fiction 1995,Documentary,"Cate Blanchett, Tom Hanks, Denzel Washington",Taika Waititi,2023,3.08,A captivating story about redemption.
+333,Scarface 2000,"Comedy, Action, Sci-Fi","Scarlett Johansson, Robert Downey Jr.",Christopher Nolan,2017,3.86,A captivating story about adventure.
+334,Inception 2006,"Thriller, Drama, Romance","Cate Blanchett, Leonardo DiCaprio, Ryan Gosling",James Cameron,2015,3.26,A captivating story about redemption.
+335,A Quiet Place 1990,"Horror, Documentary","Emma Stone, Cate Blanchett, Denzel Washington, Brad Pitt",Steven Spielberg,2016,4.58,A captivating story about love.
+336,Scream 1996,Drama,"Denzel Washington, Christian Bale, Brad Pitt",Ridley Scott,2014,3.68,A captivating story about heroism.
+337,The Revenant 2015,"Documentary, Action, Drama","Emma Stone, Cate Blanchett",Bong Joon-ho,2015,3.14,A captivating story about adventure.
+338,Blade Runner 2049 1993,"Romance, Documentary","Jennifer Lawrence, Meryl Streep, Christian Bale, Tom Hanks",Denis Villeneuve,2009,3.54,A captivating story about mystery.
+339,Parasite 2004,"Documentary, Thriller","Meryl Streep, Jennifer Lawrence",Denis Villeneuve,2007,4.13,A captivating story about heroism.
+340,Pulp Fiction 2016,"Drama, Documentary, Sci-Fi","Jennifer Lawrence, Denzel Washington, Christian Bale, Tom Hanks",Christopher McQuarrie,2000,3.35,A captivating story about adventure.
+341,Goodfellas 1991,"Thriller, Drama","Scarlett Johansson, Cate Blanchett",Christopher Nolan,2005,3.14,A captivating story about adventure.
+342,La La Land 2007,"Action, Comedy","Jennifer Lawrence, Denzel Washington, Brad Pitt",Bong Joon-ho,1997,3.99,A captivating story about adventure.
+343,The Notebook 2018,Romance,"Jennifer Lawrence, Emma Stone",Christopher McQuarrie,2012,4.0,A captivating story about mystery.
+344,Interstellar 2008,Horror,"Brad Pitt, Tom Hanks",Quentin Tarantino,2003,3.39,A captivating story about love.
+345,The Dark Knight 2016,"Sci-Fi, Romance, Drama","Tom Hanks, Ryan Gosling, Cate Blanchett, Jennifer Lawrence",Quentin Tarantino,2001,3.42,A captivating story about redemption.
+346,Scream 2009,Sci-Fi,"Cate Blanchett, Ryan Gosling, Meryl Streep, Brad Pitt",James Cameron,2012,3.99,A captivating story about heroism.
+347,Avatar 2023,"Sci-Fi, Documentary","Brad Pitt, Emma Stone, Leonardo DiCaprio, Tom Hanks",Christopher McQuarrie,2013,2.64,A captivating story about redemption.
+348,The Notebook 2020,"Horror, Comedy, Romance","Christian Bale, Meryl Streep",Bong Joon-ho,2010,2.67,A captivating story about mystery.
+349,Blade Runner 2049 2023,"Horror, Drama","Tom Hanks, Emma Stone",James Cameron,2010,3.23,A captivating story about love.
+350,Interstellar 2006,"Action, Romance, Sci-Fi","Brad Pitt, Cate Blanchett, Tom Hanks",Taika Waititi,2002,3.63,A captivating story about mystery.
+351,Forrest Gump 2012,"Sci-Fi, Romance, Horror","Meryl Streep, Robert Downey Jr., Denzel Washington, Ryan Gosling",Ridley Scott,1996,4.05,A captivating story about heroism.
+352,Interstellar 2001,Horror,"Christian Bale, Ryan Gosling, Leonardo DiCaprio, Scarlett Johansson",Denis Villeneuve,2004,4.98,A captivating story about mystery.
+353,Goodfellas 2008,"Romance, Comedy","Leonardo DiCaprio, Jennifer Lawrence, Tom Hanks",Bong Joon-ho,1994,4.49,A captivating story about heroism.
+354,The Matrix 2023,Drama,"Brad Pitt, Tom Hanks, Robert Downey Jr.",Quentin Tarantino,2002,3.67,A captivating story about mystery.
+355,La La Land 2001,"Documentary, Drama","Jennifer Lawrence, Christian Bale",Bong Joon-ho,2001,3.78,A captivating story about mystery.
+356,Parasite 2003,"Action, Documentary, Sci-Fi","Emma Stone, Robert Downey Jr.",David Fincher,1995,3.0,A captivating story about love.
+357,La La Land 2017,"Thriller, Romance, Sci-Fi","Brad Pitt, Tom Hanks, Ryan Gosling",Christopher McQuarrie,2002,3.79,A captivating story about mystery.
+358,Blade Runner 2049 2002,Romance,"Ryan Gosling, Tom Hanks",Bong Joon-ho,2005,3.57,A captivating story about love.
+359,Get Out 2014,"Romance, Comedy, Drama","Emma Stone, Meryl Streep, Robert Downey Jr., Leonardo DiCaprio",Christopher Nolan,2009,4.06,A captivating story about mystery.
+360,The Conjuring 2011,"Romance, Sci-Fi","Christian Bale, Scarlett Johansson, Robert Downey Jr.",James Cameron,1991,3.14,A captivating story about love.
+361,Pulp Fiction 1991,Comedy,"Denzel Washington, Robert Downey Jr., Leonardo DiCaprio, Christian Bale",Greta Gerwig,1992,4.22,A captivating story about heroism.
+362,A Quiet Place 1993,"Horror, Thriller, Documentary","Leonardo DiCaprio, Ryan Gosling, Tom Hanks, Emma Stone",Greta Gerwig,1997,5.03,A captivating story about heroism.
+363,The Notebook 2006,"Thriller, Action","Cate Blanchett, Robert Downey Jr., Scarlett Johansson",Greta Gerwig,1990,3.71,A captivating story about mystery.
+364,Titanic 2007,"Drama, Romance","Emma Stone, Robert Downey Jr., Brad Pitt, Leonardo DiCaprio",Christopher McQuarrie,1997,4.12,A captivating story about mystery.
+365,The Departed 2002,Drama,"Scarlett Johansson, Meryl Streep, Denzel Washington, Cate Blanchett",Denis Villeneuve,2016,4.35,A captivating story about mystery.
+366,Pride and Prejudice 2021,Action,"Cate Blanchett, Jennifer Lawrence",Denis Villeneuve,2005,3.48,A captivating story about adventure.
+367,La La Land 2021,Drama,"Leonardo DiCaprio, Denzel Washington",Steven Spielberg,1996,3.98,A captivating story about mystery.
+368,The Matrix 2019,"Sci-Fi, Documentary, Comedy","Leonardo DiCaprio, Robert Downey Jr.",Christopher Nolan,2008,3.81,A captivating story about mystery.
+369,Heat 1996,"Romance, Sci-Fi, Documentary","Tom Hanks, Robert Downey Jr.",Bong Joon-ho,2000,3.88,A captivating story about mystery.
+370,Dune 1995,"Documentary, Horror","Christian Bale, Robert Downey Jr., Leonardo DiCaprio",James Cameron,2015,3.18,A captivating story about heroism.
+371,Avatar 2016,"Thriller, Romance","Robert Downey Jr., Leonardo DiCaprio, Cate Blanchett, Tom Hanks",Quentin Tarantino,1996,3.82,A captivating story about heroism.
+372,Heat 2001,"Documentary, Thriller, Horror","Brad Pitt, Christian Bale, Emma Stone, Tom Hanks",Bong Joon-ho,1998,4.2,A captivating story about heroism.
+373,Inception 1992,"Drama, Sci-Fi","Meryl Streep, Ryan Gosling",Denis Villeneuve,1990,4.96,A captivating story about redemption.
+374,Pride and Prejudice 2023,"Sci-Fi, Romance, Comedy","Cate Blanchett, Emma Stone, Leonardo DiCaprio, Brad Pitt",Bong Joon-ho,2005,4.57,A captivating story about heroism.
+375,Inception 1993,"Thriller, Drama","Ryan Gosling, Robert Downey Jr.",Christopher McQuarrie,2020,5.52,A captivating story about heroism.
+376,La La Land 2010,Drama,"Christian Bale, Meryl Streep",Christopher Nolan,2022,3.19,A captivating story about love.
+377,The Notebook 2019,"Thriller, Sci-Fi, Drama","Emma Stone, Jennifer Lawrence, Leonardo DiCaprio",David Fincher,2018,4.5,A captivating story about mystery.
+378,Scream 1996,Documentary,"Brad Pitt, Tom Hanks, Denzel Washington",Christopher McQuarrie,1990,3.95,A captivating story about adventure.
+379,Inception 2019,"Horror, Documentary, Thriller","Christian Bale, Tom Hanks, Scarlett Johansson",David Fincher,2011,5.55,A captivating story about redemption.
+380,The Revenant 2018,"Documentary, Romance, Thriller","Leonardo DiCaprio, Ryan Gosling",Martin Scorsese,1990,3.15,A captivating story about mystery.
+381,Before Sunrise 2013,"Horror, Documentary","Leonardo DiCaprio, Tom Hanks, Robert Downey Jr., Jennifer Lawrence",Quentin Tarantino,2016,3.13,A captivating story about adventure.
+382,Blade Runner 2049 2015,"Sci-Fi, Drama","Jennifer Lawrence, Scarlett Johansson",Greta Gerwig,2011,3.32,A captivating story about adventure.
+383,Pulp Fiction 2018,"Action, Romance","Ryan Gosling, Emma Stone, Denzel Washington",Quentin Tarantino,2021,2.1,A captivating story about adventure.
+384,The Departed 2020,"Action, Horror, Sci-Fi","Robert Downey Jr., Emma Stone, Cate Blanchett, Ryan Gosling",Steven Spielberg,2014,3.38,A captivating story about redemption.
+385,Titanic 2005,"Romance, Horror, Sci-Fi","Brad Pitt, Christian Bale, Meryl Streep",David Fincher,1998,3.19,A captivating story about love.
+386,The Notebook 2010,"Horror, Thriller","Cate Blanchett, Denzel Washington, Scarlett Johansson, Emma Stone",Martin Scorsese,2008,3.92,A captivating story about mystery.
+387,Interstellar 2022,"Comedy, Romance, Thriller","Cate Blanchett, Ryan Gosling, Christian Bale, Leonardo DiCaprio",Denis Villeneuve,2020,4.07,A captivating story about redemption.
+388,Pulp Fiction 2008,"Thriller, Romance, Documentary","Tom Hanks, Denzel Washington, Leonardo DiCaprio",Christopher Nolan,2014,5.3,A captivating story about love.
+389,Before Sunrise 2007,Action,"Meryl Streep, Ryan Gosling",Ridley Scott,1999,4.56,A captivating story about adventure.
+390,Blade Runner 2049 2012,"Horror, Drama, Documentary","Leonardo DiCaprio, Emma Stone, Denzel Washington",Martin Scorsese,2014,3.34,A captivating story about love.
+391,Scream 2014,"Horror, Romance, Thriller","Brad Pitt, Ryan Gosling, Christian Bale",Christopher McQuarrie,1993,3.08,A captivating story about adventure.
+392,Blade Runner 2049 2004,"Horror, Drama, Documentary","Cate Blanchett, Ryan Gosling, Christian Bale, Denzel Washington",Greta Gerwig,2002,4.19,A captivating story about love.
+393,Hereditary 2001,"Documentary, Drama","Cate Blanchett, Denzel Washington",Steven Spielberg,2014,2.74,A captivating story about adventure.
+394,The Matrix 1998,"Horror, Documentary","Emma Stone, Meryl Streep",Christopher Nolan,2011,5.27,A captivating story about heroism.
+395,The Matrix 1993,"Comedy, Action, Drama","Emma Stone, Ryan Gosling, Meryl Streep, Jennifer Lawrence",Taika Waititi,2012,4.74,A captivating story about adventure.
+396,Titanic 2023,"Romance, Horror, Drama","Denzel Washington, Robert Downey Jr.",James Cameron,2024,3.42,A captivating story about redemption.
+397,Hereditary 2003,"Drama, Comedy","Christian Bale, Cate Blanchett, Ryan Gosling, Meryl Streep",Martin Scorsese,2023,2.43,A captivating story about heroism.
+398,Before Sunrise 2018,"Action, Documentary, Romance","Ryan Gosling, Emma Stone",Taika Waititi,2005,4.88,A captivating story about adventure.
+399,The Dark Knight 2006,"Romance, Sci-Fi, Action","Cate Blanchett, Meryl Streep, Tom Hanks, Denzel Washington",Denis Villeneuve,2022,3.71,A captivating story about redemption.
+400,Blade Runner 2049 2002,"Documentary, Action","Denzel Washington, Leonardo DiCaprio, Ryan Gosling",Quentin Tarantino,2024,4.79,A captivating story about redemption.
+401,The Dark Knight 2003,Drama,"Brad Pitt, Leonardo DiCaprio, Scarlett Johansson, Denzel Washington",Greta Gerwig,2017,2.52,A captivating story about adventure.
+402,Avatar 1992,"Comedy, Action, Sci-Fi","Leonardo DiCaprio, Tom Hanks",Quentin Tarantino,2006,3.32,A captivating story about redemption.
+403,Before Sunrise 2016,Sci-Fi,"Jennifer Lawrence, Ryan Gosling, Brad Pitt",James Cameron,2010,3.8,A captivating story about adventure.
+404,Pulp Fiction 1994,"Drama, Horror","Emma Stone, Tom Hanks, Leonardo DiCaprio, Christian Bale",Christopher McQuarrie,1996,3.84,A captivating story about mystery.
+405,Scream 2018,"Horror, Documentary, Action","Brad Pitt, Ryan Gosling, Tom Hanks",David Fincher,2000,3.44,A captivating story about redemption.
+406,Parasite 2024,Comedy,"Ryan Gosling, Robert Downey Jr., Meryl Streep",Bong Joon-ho,2013,4.3,A captivating story about adventure.
+407,The Dark Knight 2015,"Comedy, Action, Thriller","Denzel Washington, Leonardo DiCaprio, Meryl Streep, Scarlett Johansson",Greta Gerwig,2012,2.95,A captivating story about love.
+408,Titanic 2004,"Comedy, Drama","Meryl Streep, Scarlett Johansson, Leonardo DiCaprio, Robert Downey Jr.",Bong Joon-ho,1993,3.69,A captivating story about redemption.
+409,Titanic 2006,"Drama, Comedy","Scarlett Johansson, Emma Stone",David Fincher,2011,3.9,A captivating story about mystery.
+410,The Revenant 2008,Sci-Fi,"Leonardo DiCaprio, Scarlett Johansson, Christian Bale, Jennifer Lawrence",David Fincher,2011,4.21,A captivating story about redemption.
+411,Pulp Fiction 2013,"Horror, Romance, Documentary","Brad Pitt, Robert Downey Jr., Tom Hanks",Denis Villeneuve,2005,4.37,A captivating story about love.
+412,The Conjuring 2011,"Thriller, Comedy, Documentary","Jennifer Lawrence, Cate Blanchett, Christian Bale",Ridley Scott,2021,2.9,A captivating story about redemption.
+413,La La Land 2007,Comedy,"Denzel Washington, Scarlett Johansson",Ridley Scott,1994,2.57,A captivating story about adventure.
+414,The Godfather 2015,Action,"Scarlett Johansson, Tom Hanks, Denzel Washington, Meryl Streep",Christopher McQuarrie,2024,4.82,A captivating story about heroism.
+415,Scream 2008,"Comedy, Documentary, Sci-Fi","Jennifer Lawrence, Denzel Washington",Christopher McQuarrie,1995,4.07,A captivating story about heroism.
+416,Dune 2000,"Action, Romance","Robert Downey Jr., Jennifer Lawrence, Cate Blanchett, Emma Stone",Taika Waititi,1999,3.2,A captivating story about heroism.
+417,A Quiet Place 2004,"Action, Drama","Meryl Streep, Christian Bale",Martin Scorsese,1992,5.04,A captivating story about love.
+418,Get Out 1992,"Romance, Sci-Fi, Thriller","Ryan Gosling, Christian Bale",Steven Spielberg,2023,3.89,A captivating story about mystery.
+419,1917 2001,"Horror, Documentary, Thriller","Ryan Gosling, Brad Pitt, Christian Bale",Taika Waititi,1994,4.74,A captivating story about redemption.
+420,Scream 2015,"Thriller, Drama","Christian Bale, Jennifer Lawrence, Ryan Gosling",Taika Waititi,1990,3.85,A captivating story about redemption.
+421,A Quiet Place 2004,Documentary,"Denzel Washington, Ryan Gosling",Ridley Scott,2003,5.45,A captivating story about love.
+422,Parasite 1997,Comedy,"Scarlett Johansson, Brad Pitt, Christian Bale, Leonardo DiCaprio",David Fincher,2020,5.2,A captivating story about heroism.
+423,The Matrix 1991,Comedy,"Tom Hanks, Robert Downey Jr.",Taika Waititi,2000,3.6,A captivating story about love.
+424,Scarface 2000,"Action, Horror, Drama","Robert Downey Jr., Denzel Washington, Brad Pitt",Taika Waititi,1991,4.58,A captivating story about mystery.
+425,Avatar 2020,Sci-Fi,"Robert Downey Jr., Scarlett Johansson, Brad Pitt",Taika Waititi,1999,4.32,A captivating story about redemption.
+426,Pride and Prejudice 2011,Horror,"Emma Stone, Cate Blanchett, Leonardo DiCaprio",Martin Scorsese,2014,4.89,A captivating story about heroism.
+427,Hereditary 2002,Drama,"Denzel Washington, Ryan Gosling, Brad Pitt, Robert Downey Jr.",Taika Waititi,1996,3.03,A captivating story about love.
+428,Dune 2022,"Action, Thriller","Leonardo DiCaprio, Jennifer Lawrence",Bong Joon-ho,1998,4.35,A captivating story about redemption.
+429,Pride and Prejudice 2023,"Action, Thriller, Romance","Christian Bale, Tom Hanks, Denzel Washington",James Cameron,2004,4.65,A captivating story about heroism.
+430,A Quiet Place 1996,"Romance, Horror","Robert Downey Jr., Meryl Streep, Jennifer Lawrence",Martin Scorsese,1995,2.39,A captivating story about mystery.
+431,The Dark Knight 1990,"Thriller, Comedy, Drama","Denzel Washington, Leonardo DiCaprio, Cate Blanchett, Tom Hanks",James Cameron,2003,2.85,A captivating story about mystery.
+432,Titanic 2017,"Romance, Action","Emma Stone, Meryl Streep, Ryan Gosling, Denzel Washington",James Cameron,2013,2.17,A captivating story about redemption.
+433,Heat 2016,"Thriller, Documentary","Denzel Washington, Jennifer Lawrence, Robert Downey Jr., Christian Bale",Christopher McQuarrie,2020,3.58,A captivating story about mystery.
+434,The Conjuring 1998,"Romance, Thriller","Leonardo DiCaprio, Scarlett Johansson, Jennifer Lawrence, Robert Downey Jr.",Steven Spielberg,2003,4.37,A captivating story about redemption.
+435,La La Land 1993,"Romance, Thriller","Brad Pitt, Ryan Gosling",Christopher Nolan,1995,5.0,A captivating story about love.
+436,The Dark Knight 2006,"Thriller, Action","Christian Bale, Leonardo DiCaprio",Taika Waititi,1992,3.86,A captivating story about heroism.
+437,Heat 2001,"Horror, Romance","Jennifer Lawrence, Cate Blanchett, Tom Hanks, Scarlett Johansson",Bong Joon-ho,2023,5.1,A captivating story about mystery.
+438,The Revenant 2023,Action,"Scarlett Johansson, Emma Stone, Robert Downey Jr., Tom Hanks",Denis Villeneuve,2005,2.7,A captivating story about adventure.
+439,The Revenant 2015,Drama,"Ryan Gosling, Brad Pitt, Cate Blanchett",Taika Waititi,2002,2.44,A captivating story about redemption.
+440,Interstellar 2008,Drama,"Denzel Washington, Emma Stone, Christian Bale, Ryan Gosling",Ridley Scott,2004,3.76,A captivating story about redemption.
+441,La La Land 1990,Documentary,"Robert Downey Jr., Brad Pitt, Denzel Washington",Steven Spielberg,1994,4.11,A captivating story about redemption.
+442,Get Out 2006,"Romance, Action","Emma Stone, Meryl Streep, Jennifer Lawrence, Brad Pitt",Taika Waititi,2020,3.77,A captivating story about love.
+443,Pride and Prejudice 1991,"Documentary, Romance","Leonardo DiCaprio, Meryl Streep, Cate Blanchett",James Cameron,2004,2.15,A captivating story about love.
+444,Scream 2024,"Thriller, Comedy","Cate Blanchett, Meryl Streep",Martin Scorsese,2008,3.73,A captivating story about adventure.
+445,Scarface 2001,"Romance, Action","Christian Bale, Cate Blanchett, Scarlett Johansson",Taika Waititi,2007,2.76,A captivating story about love.
+446,Before Sunrise 2005,"Sci-Fi, Documentary, Romance","Scarlett Johansson, Meryl Streep, Cate Blanchett, Emma Stone",Martin Scorsese,2005,4.34,A captivating story about redemption.
+447,A Quiet Place 1997,"Comedy, Thriller","Ryan Gosling, Cate Blanchett",David Fincher,1990,4.09,A captivating story about redemption.
+448,The Notebook 2010,Documentary,"Emma Stone, Meryl Streep, Jennifer Lawrence",Quentin Tarantino,2022,3.05,A captivating story about mystery.
+449,The Notebook 1998,"Sci-Fi, Thriller","Denzel Washington, Brad Pitt",David Fincher,2024,3.39,A captivating story about adventure.
+450,Heat 2019,"Romance, Sci-Fi, Documentary","Cate Blanchett, Denzel Washington",David Fincher,2010,2.95,A captivating story about adventure.
+451,Heat 1996,Sci-Fi,"Christian Bale, Emma Stone, Meryl Streep",Quentin Tarantino,2006,3.75,A captivating story about love.
+452,Pride and Prejudice 2013,"Documentary, Horror","Jennifer Lawrence, Brad Pitt",Martin Scorsese,2016,4.56,A captivating story about mystery.
+453,Mad Max: Fury Road 2001,"Thriller, Comedy","Robert Downey Jr., Emma Stone, Scarlett Johansson, Leonardo DiCaprio",Greta Gerwig,2007,3.01,A captivating story about love.
+454,The Notebook 1999,"Thriller, Documentary, Sci-Fi","Robert Downey Jr., Jennifer Lawrence, Tom Hanks, Cate Blanchett",James Cameron,2021,4.2,A captivating story about love.
+455,Forrest Gump 2006,"Romance, Thriller, Sci-Fi","Emma Stone, Tom Hanks, Brad Pitt, Leonardo DiCaprio",Greta Gerwig,2000,3.38,A captivating story about adventure.
+456,Forrest Gump 1996,Horror,"Cate Blanchett, Christian Bale, Meryl Streep",Denis Villeneuve,2013,3.17,A captivating story about redemption.
+457,Inception 1997,"Horror, Comedy, Action","Ryan Gosling, Emma Stone, Scarlett Johansson",Taika Waititi,2024,3.71,A captivating story about love.
+458,The Revenant 2021,"Romance, Comedy","Jennifer Lawrence, Leonardo DiCaprio, Brad Pitt, Meryl Streep",David Fincher,1999,2.97,A captivating story about love.
+459,Get Out 2015,"Romance, Sci-Fi, Documentary","Leonardo DiCaprio, Robert Downey Jr.",Denis Villeneuve,2004,3.36,A captivating story about mystery.
+460,Blade Runner 2049 2015,"Horror, Romance","Jennifer Lawrence, Christian Bale, Emma Stone",Christopher McQuarrie,2018,2.84,A captivating story about heroism.
+461,La La Land 1998,Comedy,"Scarlett Johansson, Ryan Gosling, Meryl Streep, Leonardo DiCaprio",Martin Scorsese,2000,5.37,A captivating story about heroism.
+462,The Dark Knight 2020,Drama,"Tom Hanks, Cate Blanchett, Brad Pitt, Denzel Washington",Steven Spielberg,1996,3.83,A captivating story about mystery.
+463,Avatar 2009,"Comedy, Action, Romance","Scarlett Johansson, Meryl Streep",David Fincher,1998,3.24,A captivating story about love.
+464,The Dark Knight 2010,"Comedy, Action, Thriller","Jennifer Lawrence, Denzel Washington, Meryl Streep",Christopher McQuarrie,2018,3.97,A captivating story about love.
+465,The Conjuring 2017,"Comedy, Horror, Thriller","Ryan Gosling, Cate Blanchett, Denzel Washington, Meryl Streep",Denis Villeneuve,2020,3.71,A captivating story about redemption.
+466,Interstellar 2009,Drama,"Brad Pitt, Meryl Streep, Robert Downey Jr.",Ridley Scott,1990,3.62,A captivating story about adventure.
+467,The Matrix 2024,"Comedy, Documentary, Thriller","Cate Blanchett, Jennifer Lawrence",David Fincher,2009,4.29,A captivating story about adventure.
+468,Goodfellas 1990,"Horror, Documentary","Christian Bale, Scarlett Johansson, Brad Pitt, Denzel Washington",James Cameron,2015,4.41,A captivating story about love.
+469,Scarface 2004,Thriller,"Leonardo DiCaprio, Brad Pitt, Scarlett Johansson",Christopher McQuarrie,2007,3.38,A captivating story about mystery.
+470,Parasite 2001,"Horror, Sci-Fi, Drama","Meryl Streep, Leonardo DiCaprio",Bong Joon-ho,2019,3.34,A captivating story about redemption.
+471,La La Land 2002,"Horror, Romance","Tom Hanks, Robert Downey Jr., Cate Blanchett",Christopher McQuarrie,1991,3.58,A captivating story about love.
+472,The Dark Knight 1998,Horror,"Jennifer Lawrence, Tom Hanks, Scarlett Johansson, Leonardo DiCaprio",Quentin Tarantino,1990,1.96,A captivating story about heroism.
+473,Parasite 2009,Romance,"Christian Bale, Jennifer Lawrence, Tom Hanks",Denis Villeneuve,1995,2.59,A captivating story about love.
+474,Mad Max: Fury Road 1994,Horror,"Jennifer Lawrence, Robert Downey Jr., Scarlett Johansson, Meryl Streep",James Cameron,1990,4.89,A captivating story about adventure.
+475,1917 1992,"Sci-Fi, Documentary, Thriller","Jennifer Lawrence, Leonardo DiCaprio",Christopher McQuarrie,2003,5.12,A captivating story about heroism.
+476,The Revenant 1992,"Horror, Comedy","Denzel Washington, Cate Blanchett, Leonardo DiCaprio, Meryl Streep",David Fincher,2009,3.6,A captivating story about love.
+477,1917 1997,"Action, Thriller","Ryan Gosling, Brad Pitt",Denis Villeneuve,1990,4.26,A captivating story about love.
+478,Titanic 1990,"Drama, Sci-Fi","Emma Stone, Jennifer Lawrence",Greta Gerwig,1999,4.05,A captivating story about mystery.
+479,Mad Max: Fury Road 2021,Sci-Fi,"Ryan Gosling, Emma Stone",Denis Villeneuve,1993,6.26,A captivating story about adventure.
+480,Avatar 1996,"Comedy, Romance","Jennifer Lawrence, Scarlett Johansson",Denis Villeneuve,2012,4.7,A captivating story about heroism.
+481,Goodfellas 2012,"Sci-Fi, Action, Romance","Robert Downey Jr., Meryl Streep, Tom Hanks, Jennifer Lawrence",Greta Gerwig,2018,3.7,A captivating story about redemption.
+482,Parasite 2001,"Documentary, Drama","Christian Bale, Cate Blanchett, Jennifer Lawrence, Meryl Streep",Taika Waititi,2000,3.04,A captivating story about adventure.
+483,The Departed 2024,"Comedy, Sci-Fi, Documentary","Jennifer Lawrence, Tom Hanks, Denzel Washington",James Cameron,2001,2.51,A captivating story about adventure.
+484,Dune 2010,"Romance, Thriller, Horror","Leonardo DiCaprio, Ryan Gosling, Denzel Washington, Brad Pitt",Martin Scorsese,2023,3.96,A captivating story about heroism.
+485,The Matrix 2016,"Comedy, Horror, Documentary","Christian Bale, Leonardo DiCaprio, Ryan Gosling, Denzel Washington",Bong Joon-ho,1994,3.19,A captivating story about adventure.
+486,Interstellar 2002,Comedy,"Jennifer Lawrence, Scarlett Johansson",Steven Spielberg,1992,2.66,A captivating story about redemption.
+487,Heat 2006,"Thriller, Romance, Sci-Fi","Christian Bale, Scarlett Johansson",Taika Waititi,1994,3.28,A captivating story about adventure.
+488,Pride and Prejudice 2019,Documentary,"Tom Hanks, Christian Bale, Denzel Washington, Brad Pitt",Denis Villeneuve,1993,2.93,A captivating story about redemption.
+489,The Revenant 2009,"Action, Romance","Scarlett Johansson, Denzel Washington",Steven Spielberg,1996,5.15,A captivating story about love.
+490,Heat 2005,"Thriller, Drama, Documentary","Ryan Gosling, Robert Downey Jr., Denzel Washington, Emma Stone",James Cameron,1996,4.51,A captivating story about redemption.
+491,The Conjuring 1996,"Documentary, Romance","Robert Downey Jr., Denzel Washington",James Cameron,2022,3.79,A captivating story about mystery.
+492,Blade Runner 2049 2012,"Comedy, Horror, Thriller","Denzel Washington, Christian Bale, Ryan Gosling",James Cameron,2017,4.98,A captivating story about mystery.
+493,Avatar 2014,"Sci-Fi, Horror, Thriller","Cate Blanchett, Meryl Streep, Christian Bale, Jennifer Lawrence",David Fincher,2015,3.86,A captivating story about adventure.
+494,Hereditary 2023,"Action, Comedy, Horror","Meryl Streep, Tom Hanks",Ridley Scott,2004,3.11,A captivating story about love.
+495,The Revenant 2022,"Action, Thriller","Emma Stone, Cate Blanchett, Robert Downey Jr., Leonardo DiCaprio",Christopher Nolan,2019,5.02,A captivating story about mystery.
+496,Inception 2013,Comedy,"Scarlett Johansson, Cate Blanchett, Meryl Streep, Emma Stone",Steven Spielberg,2015,4.23,A captivating story about redemption.
+497,Interstellar 2020,Drama,"Jennifer Lawrence, Emma Stone",Steven Spielberg,2009,2.97,A captivating story about adventure.
+498,The Revenant 2012,"Thriller, Action, Documentary","Brad Pitt, Leonardo DiCaprio, Scarlett Johansson",Greta Gerwig,1990,3.65,A captivating story about heroism.
+499,Goodfellas 1992,Horror,"Denzel Washington, Emma Stone, Robert Downey Jr.",Denis Villeneuve,2022,3.1,A captivating story about love.
+500,The Revenant 2018,Action,"Emma Stone, Denzel Washington, Leonardo DiCaprio, Scarlett Johansson",James Cameron,2008,2.69,A captivating story about heroism.
